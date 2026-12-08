@@ -5,147 +5,31 @@
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>聚合 AI 领域建设者的 X、播客和博客内容。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:52:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:23:00 +0000</lastBuildDate>
     <item>
-      <title>chinese  https://t.co/r2jZUyKf6X</title>
-      <link>https://x.com/swyx/status/2129799456371687777</link>
-      <description>作者：Swyx
-账号：@swyx
-简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
-
-affiliations:
-- @smol_ai
-- @cognition
-- @temporalio
-- @aidotengineer
-- @latentspacepod
-
-chinese
-
-https://t.co/r2jZUyKf6X</description>
-      <pubDate>Mon, 07 Dec 2026 04:45:34 +0000</pubDate>
-      <guid isPermaLink="false">2129799456371687777</guid>
-    </item>
-    <item>
-      <title>I have seen alot of politicians post about Jacky along the lines of &quot;my heart goes out to...&quot; and &quot;my thoughts and prayers are with...&quot;   I have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe...</title>
-      <link>https://x.com/petergyang/status/2129785122526519305</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-I have seen alot of politicians post about Jacky along the lines of &quot;my heart goes out to...&quot; and &quot;my thoughts and prayers are with...&quot; 
-
-I have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe.
-
-It's hard not to be disillusioned by all this.</description>
-      <pubDate>Mon, 07 Dec 2026 03:48:37 +0000</pubDate>
-      <guid isPermaLink="false">2129785122526519305</guid>
-    </item>
-    <item>
-      <title>Self-Improving Software https://t.co/7Q0BA4RjOU</title>
-      <link>https://x.com/amasad/status/2129777539749122390</link>
-      <description>作者：Amjad Masad
-账号：@amasad
-简介：ceo @replit. civilizationist
-
-Self-Improving Software https://t.co/7Q0BA4RjOU</description>
-      <pubDate>Mon, 07 Dec 2026 03:18:29 +0000</pubDate>
-      <guid isPermaLink="false">2129777539749122390</guid>
-    </item>
-    <item>
-      <title>Respect to the Anything team for what they built and thank you for entrusting us with your users.  To the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa</title>
-      <link>https://x.com/amasad/status/2129772254515143085</link>
-      <description>作者：Amjad Masad
-账号：@amasad
-简介：ceo @replit. civilizationist
-
-Respect to the Anything team for what they built and thank you for entrusting us with your users.
-
-To the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa</description>
-      <pubDate>Mon, 07 Dec 2026 02:57:29 +0000</pubDate>
-      <guid isPermaLink="false">2129772254515143085</guid>
-    </item>
-    <item>
-      <title>Such a huge opportunity in the implementation layer of AI right now.   Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep com...</title>
-      <link>https://x.com/levie/status/2129770794431746428</link>
+      <title>Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more.  Knowledge management has been one of the most thankless categories of enterprise work for ba...</title>
+      <link>https://x.com/levie/status/2130181274728046692</link>
       <description>作者：Aaron Levie
 账号：@levie
 简介：ceo @box - your business lives in content. unleash it with AI
 
-Such a huge opportunity in the implementation layer of AI right now. 
+Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more.
 
-Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. 
+Knowledge management has been one of the most thankless categories of enterprise work for basically the entire history of IT. Now, suddenly it may become one of the most important. 
 
-Most organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.
+In most enterprises these projects and programs fail because information becomes stale and out of date. The upside was quite limited because at best you may save employees an hour a day when they’re searching for information they need. Lots of maintenance work, limited upside.
 
-Few companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. 
+Now, enter Agents. Agents are the first time we have information that can be read and processed at machine speed. And at essentially infinite scale. This means the leverage on accessing the right information goes up dramatically, and the disasters with working with the wrong information are proportionally bad.
 
-One of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. 
+That context lives inside our enterprise information, and the way companies organize, govern, and connect it between people and agents will all but determine how fast they can go with AI. 
 
-In every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.</description>
-      <pubDate>Mon, 07 Dec 2026 02:51:41 +0000</pubDate>
-      <guid isPermaLink="false">2129770794431746428</guid>
+This is a huge problem to solve in businesses of all sizes. Tons of opportunity for anyone that can build this out for enterprises today. None of it comes organically - it requires real discipline and effort, but the output gains become enormous.</description>
+      <pubDate>Tue, 08 Dec 2026 06:02:47 +0000</pubDate>
+      <guid isPermaLink="false">2130181274728046692</guid>
     </item>
     <item>
-      <title>I asked @jsnnsa at @spawn: &quot;Are you worried about the ROI of spending $3M / month on tokens?&quot;  His answer:  We track the ROI of every token very carefully, in a way you couldn't do with human labor. We know where every token was spent and whether it was regrettable or worth it.  But we're actually m...</title>
-      <link>https://x.com/petergyang/status/2129742732054921540</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-I asked @jsnnsa at @spawn: &quot;Are you worried about the ROI of spending $3M / month on tokens?&quot;
-
-His answer:
-
-We track the ROI of every token very carefully, in a way you couldn't do with human labor. We know where every token was spent and whether it was regrettable or worth it.
-
-But we're actually more worried about the opportunity cost of not spending enough [on tokens].
-
-If we got conservative and spent only a little on tokens, maybe we aren't able to do iOS as fast. Or maybe the first big superhuman AI game isn't built on Spawn.
-
-So our main goal is to figure out how many dollars of tokens we can deploy productively.&quot;
-
-📌 Watch our full episode here: https://t.co/DQer8P4J21</description>
-      <pubDate>Mon, 07 Dec 2026 01:00:10 +0000</pubDate>
-      <guid isPermaLink="false">2129742732054921540</guid>
-    </item>
-    <item>
-      <title>This level and the bank level in GTA 6 are some of the best I ever played in all my years of gaming. Just insane.  Also getting Michael Jai White to voice the character is genius. https://t.co/LiGzzMkSKO</title>
-      <link>https://x.com/petergyang/status/2129739138832408954</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-This level and the bank level in GTA 6 are some of the best I ever played in all my years of gaming. Just insane.
-
-Also getting Michael Jai White to voice the character is genius. https://t.co/LiGzzMkSKO</description>
-      <pubDate>Mon, 07 Dec 2026 00:45:53 +0000</pubDate>
-      <guid isPermaLink="false">2129739138832408954</guid>
-    </item>
-    <item>
-      <title>I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..  (Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.  Had so much fun grading...</title>
-      <link>https://x.com/nikunj/status/2129725398141542786</link>
-      <description>作者：Nikunj Kothari
-账号：@nikunj
-简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
-
-I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..
-
-(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.
-
-Had so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. 
-
-It’s not perfect by any means but early feedback is positive from the six founders that I sent this to. 
-
-Try it and roast / give feedback! 
-
-https://t.co/MKLOY13b5Q</description>
-      <pubDate>Sun, 06 Dec 2026 23:51:17 +0000</pubDate>
-      <guid isPermaLink="false">2129725398141542786</guid>
-    </item>
-    <item>
-      <title>🆕 The Case for AI Systems Engineering  https://t.co/aNzQH4acgK  &quot;Software is solved&quot; &quot;Taste is the bottleneck&quot; &quot;Ambition is the bottleneck&quot; &quot;Try my skill, it changes everything&quot; &quot;Introducing NewModel, our most powerful model yet&quot;  Cool... but fundamentally unserious!  AI Engineering needs a systems ...</title>
-      <link>https://x.com/swyx/status/2129719320594812968</link>
+      <title>basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct</title>
+      <link>https://x.com/swyx/status/2130162035245937082</link>
       <description>作者：Swyx
 账号：@swyx
 简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
@@ -157,148 +41,24 @@ affiliations:
 - @aidotengineer
 - @latentspacepod
 
-🆕 The Case for AI Systems Engineering
-
-https://t.co/aNzQH4acgK
-
-&quot;Software is solved&quot;
-&quot;Taste is the bottleneck&quot;
-&quot;Ambition is the bottleneck&quot;
-&quot;Try my skill, it changes everything&quot;
-&quot;Introducing NewModel, our most powerful model yet&quot;
-
-Cool... but fundamentally unserious!
-
-AI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. 
-
-new talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96
-
-thanks for having me!</description>
-      <pubDate>Sun, 06 Dec 2026 23:27:08 +0000</pubDate>
-      <guid isPermaLink="false">2129719320594812968</guid>
+basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct</description>
+      <pubDate>Tue, 08 Dec 2026 04:46:20 +0000</pubDate>
+      <guid isPermaLink="false">2130162035245937082</guid>
     </item>
     <item>
-      <title>It’s been really cool to randomly see people in NYC on @infinitemachine bikes! https://t.co/OqI3ZWlV6s</title>
-      <link>https://x.com/amasad/status/2129682794674827401</link>
+      <title>It’s great they’re paying engineers with Repetitive Stress Injury (RSI) well https://t.co/pN8msfOX1K</title>
+      <link>https://x.com/amasad/status/2130156093502579165</link>
       <description>作者：Amjad Masad
 账号：@amasad
 简介：ceo @replit. civilizationist
 
-It’s been really cool to randomly see people in NYC on @infinitemachine bikes! https://t.co/OqI3ZWlV6s</description>
-      <pubDate>Sun, 06 Dec 2026 21:02:00 +0000</pubDate>
-      <guid isPermaLink="false">2129682794674827401</guid>
+It’s great they’re paying engineers with Repetitive Stress Injury (RSI) well https://t.co/pN8msfOX1K</description>
+      <pubDate>Tue, 08 Dec 2026 04:22:43 +0000</pubDate>
+      <guid isPermaLink="false">2130156093502579165</guid>
     </item>
     <item>
-      <title>Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp;amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.</title>
-      <link>https://x.com/rauchg/status/2129681590657888542</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
-
-Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp;amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.</description>
-      <pubDate>Sun, 06 Dec 2026 20:57:13 +0000</pubDate>
-      <guid isPermaLink="false">2129681590657888542</guid>
-    </item>
-    <item>
-      <title>Virtue signal and bad outcomes in college admissions looks like this  Reform the University of California system https://t.co/lxGY5tQG9Y</title>
-      <link>https://x.com/garrytan/status/2129650315402289607</link>
-      <description>作者：Garry Tan
-账号：@garrytan
-简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-
-Virtue signal and bad outcomes in college admissions looks like this
-
-Reform the University of California system https://t.co/lxGY5tQG9Y</description>
-      <pubDate>Sun, 06 Dec 2026 18:52:56 +0000</pubDate>
-      <guid isPermaLink="false">2129650315402289607</guid>
-    </item>
-    <item>
-      <title>Take the red pill https://t.co/I7PnIBqmaj</title>
-      <link>https://x.com/garrytan/status/2129646148705276412</link>
-      <description>作者：Garry Tan
-账号：@garrytan
-简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-
-Take the red pill https://t.co/I7PnIBqmaj</description>
-      <pubDate>Sun, 06 Dec 2026 18:36:23 +0000</pubDate>
-      <guid isPermaLink="false">2129646148705276412</guid>
-    </item>
-    <item>
-      <title>If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!</title>
-      <link>https://x.com/sama/status/2129644484980085159</link>
-      <description>作者：Sam Altman
-账号：@sama
-简介：The mission of OpenAI is to ensure that AGI benefits all of humanity
-
-If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!</description>
-      <pubDate>Sun, 06 Dec 2026 18:29:46 +0000</pubDate>
-      <guid isPermaLink="false">2129644484980085159</guid>
-    </item>
-    <item>
-      <title>Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.</title>
-      <link>https://x.com/rauchg/status/2129643931940147708</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
-
-Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.</description>
-      <pubDate>Sun, 06 Dec 2026 18:27:34 +0000</pubDate>
-      <guid isPermaLink="false">2129643931940147708</guid>
-    </item>
-    <item>
-      <title>Non-AI founder at a VC event  https://t.co/5F7mAhWfOf</title>
-      <link>https://x.com/mattturck/status/2129641116244775281</link>
-      <description>作者：Matt Turck
-账号：@mattturck
-简介：VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
-
-Non-AI founder at a VC event  https://t.co/5F7mAhWfOf</description>
-      <pubDate>Sun, 06 Dec 2026 18:16:23 +0000</pubDate>
-      <guid isPermaLink="false">2129641116244775281</guid>
-    </item>
-    <item>
-      <title>The greatest antidote to ANY psychosis is to build.. every day, consistently.   Talking to builders, they feel a lot of anxiety and uncertainty, but then the best ones have gotten used to the following cycle:  &gt; new model comes out with insane benchmarks  &gt; you think it’s so over  &gt; you build using ...</title>
-      <link>https://x.com/nikunj/status/2129637345133732263</link>
-      <description>作者：Nikunj Kothari
-账号：@nikunj
-简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
-
-The greatest antidote to ANY psychosis is to build.. every day, consistently. 
-
-Talking to builders, they feel a lot of anxiety and uncertainty, but then the best ones have gotten used to the following cycle:
-
-&gt; new model comes out with insane benchmarks
-
-&gt; you think it’s so over
-
-&gt; you build using the model and realize “well there are so many shapes it can’t do yet”*
-
-&gt; you carry on and keep selling to your audience (developers, company etc)
-
-&gt; they continue to need more help and you continue to print. 
-
-&gt; rinse and repeat
-
-* the only caveat here is your ambition needs to continue to be high and you’re constantly staying ahead of the models. this is what’s different about this era that every 3-6 months you’re reassessing your ambition and roadmap. it’s uncomfortable for a LOT of people.</description>
-      <pubDate>Sun, 06 Dec 2026 18:01:24 +0000</pubDate>
-      <guid isPermaLink="false">2129637345133732263</guid>
-    </item>
-    <item>
-      <title>When it comes to video, personally I don't need AI to do the &quot;generation&quot;; it looks fake. I just need it to do &quot;enhancement&quot;: just make my hair look good on bad hair days; make my lighting &amp; background look good even when I don't have a professional environment  And no I don't want an avatar, I stil...</title>
-      <link>https://x.com/zarazhangrui/status/2129636669037199598</link>
-      <description>作者：Zara Zhang
-账号：@zarazhangrui
-简介：Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL
-
-When it comes to video, personally I don't need AI to do the &quot;generation&quot;; it looks fake. I just need it to do &quot;enhancement&quot;: just make my hair look good on bad hair days; make my lighting &amp; background look good even when I don't have a professional environment
-
-And no I don't want an avatar, I still want to be me</description>
-      <pubDate>Sun, 06 Dec 2026 17:58:43 +0000</pubDate>
-      <guid isPermaLink="false">2129636669037199598</guid>
-    </item>
-    <item>
-      <title>￼ aussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp</title>
-      <link>https://x.com/swyx/status/2129546502762860847</link>
+      <title>i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it  last updated chart from @petergostev   meanwhile @_mohansolo now reports 5m antigravity users, where Codex was in May. https://t.co/LtwFo5tysl https://t.co/F9RFec8og9</title>
+      <link>https://x.com/swyx/status/2130149628951793938</link>
       <description>作者：Swyx
 账号：@swyx
 简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
@@ -310,107 +70,413 @@ affiliations:
 - @aidotengineer
 - @latentspacepod
 
-￼
-aussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp</description>
-      <pubDate>Sun, 06 Dec 2026 12:00:25 +0000</pubDate>
-      <guid isPermaLink="false">2129546502762860847</guid>
+i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it
+
+last updated chart from @petergostev 
+
+meanwhile @_mohansolo now reports 5m antigravity users, where Codex was in May. https://t.co/LtwFo5tysl https://t.co/F9RFec8og9</description>
+      <pubDate>Tue, 08 Dec 2026 03:57:02 +0000</pubDate>
+      <guid isPermaLink="false">2130149628951793938</guid>
     </item>
     <item>
-      <title>NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026</title>
-      <link>https://www.youtube.com/watch?v=w-qJVSKI0zk</link>
+      <title>Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin it into something new. Remix is popular for memes, videos, and games today, but we think it'll spread to a whole lot more over time!</title>
+      <link>https://x.com/joshwoodward/status/2130138895178506438</link>
+      <description>作者：Josh Woodward
+账号：@joshwoodward
+简介：VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
+
+Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin it into something new. Remix is popular for memes, videos, and games today, but we think it'll spread to a whole lot more over time!</description>
+      <pubDate>Tue, 08 Dec 2026 03:14:23 +0000</pubDate>
+      <guid isPermaLink="false">2130138895178506438</guid>
+    </item>
+    <item>
+      <title>Inside AI, there are two wolves..  People who've spent their entire lives dedicated to a craft, suddenly feeling powerless. Imagine all the people who wrote code for five to ten years waking up to the possibility that they never have to write code again. Writing code by hand is not important anymore...</title>
+      <link>https://x.com/nikunj/status/2130134221817802837</link>
+      <description>作者：Nikunj Kothari
+账号：@nikunj
+简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
+
+Inside AI, there are two wolves..
+
+People who've spent their entire lives dedicated to a craft, suddenly feeling powerless. Imagine all the people who wrote code for five to ten years waking up to the possibility that they never have to write code again. Writing code by hand is not important anymore. It's more about the abstractions above it. A lot of my friends who have been coding are feeling that loss of &quot;I don't even want to code anymore.&quot; 
+
+Same for the people who have been working on a math problem for 5 to 10 years, as experiment after experiment, like Navier-Stokes or the Riemann hypothesis, falls, done with AI. I have definitely seen a lot of FUD with mathematicians. As someone who's not in either of those fields, I have so much deep empathy for this. I'm by no means saying it's done. But you can feel a bit of apathy from them, like oh shit, what was I doing my entire life honing this craft? And it’s completely justified. 
+
+And then there's the other side, where people are suddenly so free. Think about the average consumer or a product person like me. The people I end up talking to are more on that bright side, people with agency who are suddenly unshackled. Someone who has strong distribution or sales is finally able to build the product of their dreams. 
+
+The surgeon who was shackled with software has now built their own software to run things end to end. A friend's grandma, who discovered this just by chatting through Muse, can now set up a shop and build tools to teach. Those people are on cloud nine. They don't have to be limited to their knowledge of doing things. Just them and AI, with a lot of persistence and agency and asking deep, curious questions, are going to achieve something that was not even possible for me to think about in my lifetime. Their greatest barrier is just time and agency.
+
+It's crazy that this is the bifurcated world we live in, where people are having either an existential crisis or bliss, with a huge valley in the middle. I don't think anybody wins per se. The abstraction levels will keep getting higher as recursive self-improvement from these models increases, and we need to be open to the mindset that the future is about continuing to be more ambitious, and it's us AND AI.</description>
+      <pubDate>Tue, 08 Dec 2026 02:55:49 +0000</pubDate>
+      <guid isPermaLink="false">2130134221817802837</guid>
+    </item>
+    <item>
+      <title>Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.</title>
+      <link>https://x.com/petergyang/status/2130132842059534504</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.</description>
+      <pubDate>Tue, 08 Dec 2026 02:50:20 +0000</pubDate>
+      <guid isPermaLink="false">2130132842059534504</guid>
+    </item>
+    <item>
+      <title>AI means if you can talk, you can build  https://t.co/me2vJrhTih https://t.co/jzFf5nuE4R</title>
+      <link>https://x.com/garrytan/status/2130125584378528197</link>
+      <description>作者：Garry Tan
+账号：@garrytan
+简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+
+AI means if you can talk, you can build
+
+https://t.co/me2vJrhTih https://t.co/jzFf5nuE4R</description>
+      <pubDate>Tue, 08 Dec 2026 02:21:29 +0000</pubDate>
+      <guid isPermaLink="false">2130125584378528197</guid>
+    </item>
+    <item>
+      <title>Give this kid a Fields Medal already. https://t.co/M46eA2mO7x</title>
+      <link>https://x.com/adityaag/status/2130122426575204644</link>
+      <description>作者：Aditya Agarwal
+账号：@adityaag
+简介：General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
+
+Give this kid a Fields Medal already. https://t.co/M46eA2mO7x</description>
+      <pubDate>Tue, 08 Dec 2026 02:08:56 +0000</pubDate>
+      <guid isPermaLink="false">2130122426575204644</guid>
+    </item>
+    <item>
+      <title>&quot;We will never hire a thousand people.&quot;  From @jsnnsa at @spawn:  &quot;This is mostly because agents can now do about a thousand people's worth of work.  In 2024, when I started Spawn, I tweeted something like, I think it's possible to build a company that IPOs with less than 20 people.  This view hasn'...</title>
+      <link>https://x.com/petergyang/status/2130105107627102466</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+&quot;We will never hire a thousand people.&quot;
+
+From @jsnnsa at @spawn:
+
+&quot;This is mostly because agents can now do about a thousand people's worth of work.
+
+In 2024, when I started Spawn, I tweeted something like, I think it's possible to build a company that IPOs with less than 20 people.
+
+This view hasn't changed. If anything, I think it's fewer people.&quot;
+
+📌 Watch our full episode here: https://t.co/DQer8P4J21</description>
+      <pubDate>Tue, 08 Dec 2026 01:00:07 +0000</pubDate>
+      <guid isPermaLink="false">2130105107627102466</guid>
+    </item>
+    <item>
+      <title>@ahuja_karan @grok what are the top 5 questions people want to know</title>
+      <link>https://x.com/petergyang/status/2130101382900510794</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+@ahuja_karan @grok what are the top 5 questions people want to know</description>
+      <pubDate>Tue, 08 Dec 2026 00:45:19 +0000</pubDate>
+      <guid isPermaLink="false">2130101382900510794</guid>
+    </item>
+    <item>
+      <title>🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs</title>
+      <link>https://www.youtube.com/watch?v=Ra9R_egIXLQ</link>
       <description>播客：Latent Space
 
-Everyone was focusing on RL basically. And I'm seeing actually a big comeback on the pre-training side. Agents can really write great kernels. That was not the case last year. It, it has nothing to do with four at all.
+Maybe last year, the kind of like dominant approach to training a robot, uh, to replicate or learn a task from demonstration was, uh, a teleoperation.
 
-Um, like they completely changed the architecture. So I remember people were calling this like you should call this V- DCV5. Hi, we're in the remote studio with the Alphacive team. Welcome back, guys. How you doing?
+You had a lot of companies raising a lot of money to create a sort of like teleoperation farms, where you have people with like joysticks or controllers, right?
 
-Good. Thanks for having us. Um, can everyone say hi and maybe like correlate, uh, voices with names just in case people are listening on audio, uh, what you do and maybe a, a favorite paper that you picked?
+That then teleoperate a robot next to them to manipulate an object. First of all, it's incredibly expensive. You might argue it's gonna be hard to, to get internet scale data with something so expensive.
 
-[laughs] Yeah. Um, so I guess, yeah, my name is Rehan, one of the co-founders of Alphacive. Um, I'd say favorite paper for the year if, if, if I caught you there correctly, um, is probably fine-tuning with sampling.
+It used to be a big technical constraint. Teleoperation is very information-rich. You get contact data, you get torque data, and cameras too. From video data, you get the least possible amount of information.
 
-So SFT works better than you'd expect. Um, we'll be happy to go into that, uh, but Lino, Daniel. Yeah, I'm happy to go next. Um, yeah, I'm Lino. Um, I'm kind of in like a CTO engineering role here at Alphacive.
+But because you don't disturb people and because it's much easier to scale video collection than teleoperation, right now, I would say all the most sophisticated robotics approaches are focused on learning from video demonstration.
 
-Um, I think definitely my favorite paper has been LeGePA. I think it's-- has a really elegant, um, honestly really elegant der- derivation.
+There's been another leap forward that made video so compelling. It used to be that you needed like, like a hundred, sometimes a thousand examples before learning a single task.
 
-Um, and I'm ex- really excited to see applications of it outside of, I guess, just LeCun's team. I'm Daniel. I'm also one of the co-founders of Alphacive.
+Now we're down to, I would say, one to ten. Now it becomes possible because now you don't need to ask a scientist, &quot;Hey, give me a thousand examples,&quot; or, &quot;I give you this camera, you just wear it.&quot; Right?
 
-And yeah, I would say the RLM paper is probably one of my favorites.
+You do what you would do anyways five times, and now you've got a robot that can do the same thing. [instrumental music] So Fred, thank you for inviting us to see your awesome gear. Can you just tell us...
 
-Um, I thought it definitely changed the way people think about harnesses, and it also influenced, uh, a lineage of, I would say, a lot of other papers that have come out.
+Let's, let's just start, I think a lot of bio people even are not familiar with this part of bio automation, uh, and, and manufacturing processes, unfamiliar to many, many people, even if they work in discovery.
 
-And so in terms of your harness design, I would say that that was by far the most influential one. So I would say it was, it was one of my favorites for sure.
+So can you just tell us, okay, what are we looking at? What's the business thesis of Multiply? Why did you build this amazing machine? Wonderful. Yeah, thank you.
 
-Oh, man, I was gonna say RLM, but I think it's a pretty obvious- [laughs]... uh, obvious one out there. Um, well, okay, I mean, I, I don't know. Vib- Vibha, do you have one?
+First of all, uh, thank you very much for being here, and welcome. It's really a pleasure to show you our next generation robotic systems. Uh, so I'm, I'm Fred, the co-founder and CEO of Multiply Labs.
 
-[laughs] I think, um, the Xiaomi MIMO two point six, the multi- Ooh. -on policy teacher distillation. Of course. I think it's like, okay, we've shifted so much of our compute budget to post-training. This stuff works.
+And, uh, at Multiply Labs, what we do is we develop robotic systems specifically for the manufacturing of advanced biological therapies.
 
-Like there's so much that you can still pull there. Like people wanna do continual learning. Maybe you have smart teachers and you distill back to base model. Like I think that's a fun one, right?
+So what you see is clearly a robot that hopefully, clearly is also doing like life science stuff, but it's not, uh, drug discovery. It's not doing a lab experiment.
 
-It's a new, a new field that has a good paper. Yeah. Awesome. Um, okay. I wanna set a little bit of context, uh, just for people who don't look at papers all day long.
+This is what happens after a drug is discovered when it needs to be made, and it's need-- it needs to be given to a patient, and so it needs to be sterile. It needs to fulfill FDA regulations.
 
-Uh, you know, primarily we, we s- we serve some researchers, but also a, a lot of our audience is just engineers and founders and- Yeah... uh, they, they-- there's just this blob of research just out there.
+To do this part, that unfortunately often is neglected, you need completely different robots with respect to, uh, what's used in the lab.
 
-Just always happening, always breaking- Yeah... always soda.
+Uh, so what you see here, rather than lab automation, is what we, you know, call physical AI for the factory.
 
-Um, so, uh, the, the, you know, I, I was just reflecting on like you guys have started the perfect business, uh, for dealing with the massive amounts of slop that, uh, is the sort of paper de- deluge.
+We believe that robots like these are gonna essentially be manufacturing all of the next generation, you know, uh, uh, therapies moving forward because they're much faster, the costs are much less, and they're much more sterile.
 
-Um, uh, so papers are up, uh, sixteen point seven x, uh, over the last ten years. Uh, I, I think they're up like three-- they're like increased by like three thousand papers this year for NeurIPS.
+You know, there, there are lots of robots out there, even for some pharmaceutical applications. Why did you see the gap in the market?
 
-Um, so it's, uh, the-- yeah, this is like the, the rough curve for, uh, what is submitted versus what is accepted. Um, and, uh, there's, there's ma- like what, what is it?
+Yeah, I mean, we saw that essentially the market was focused on, uh, automating the first half of the, let's say, um, medicine life cycle, right?
 
-There's like thirty thousand, uh, people coming to, to NeurIPS in Sydney. Um, Vibhu and I will be there. I'm actually, uh, uh, in Singapore right now getting ready to go. Um, and there's just like so much stuff going on.
+The first half is you start with experiments and you try a lot of things, but you don't care about sterility because that stuff will never be given to a person or even an animal.
 
-Uh, and so what we're hoping to do in this podcast is basically to try to give people a sense of like, well, what's the top topics of the year? Uh, perhaps some of them will be seen at NeurIPS.
+Actually, animal manufacturing standards are actually the same as people. It's not that there is a separate set of standards for animal drugs, right?
 
-Uh, many of them will not be seen at NeurIPS. You guys, uh, have the perfect platform for analyzing this and, uh, and we figure we go over it.
+So long story short, when you do something in a lab, you just want to know if maybe it works on test cells, and then you throw everything away, right? So you don't care about cross-contamination.
 
-You're, you're-- we're also announcing, I guess the-- your top hundred lists of the year. Uh- Yeah... I guess maybe go into like why you guys bother to put together a list like this. [laughs] Yeah, no, absolutely.
+You don't care about having a few wrong cells inside there. You're looking for an indication of whether it works or not.
 
-So you show this kind of exponential graph of, uh, you know, NeurIPS submissions. It's also reflected in archive submissions and papers.
+There's been immense investment, tens of billions in calling-- in creating the so-called digital scientist, right?
 
-So there's been an exponential curve on archive honestly for like the last ten years. It feels like it's this exponential curve continuing and continuing.
+So essentially a robotic system that can run experiments, get data, and then give the data to models that then, uh, suggest new drugs. The problem is that once you have good results there,
 
-I think i- in October there were like, like on aggregate, like forty thousand papers on archive, which is just ridiculous in one month.
+if it works, you actually need to make these for people.
 
-Uh, they had to put like a cap on the number of papers and still, you know, skyrocketing.
+You can't use lab robots to make drugs that you give to people because when you start making regulated drugs, even if you have a single wrong cell, let's, let's say you have a single wrong bacteria, that bacteria is gonna grow.
 
-Um, and so for us, I think we wanted to highlight at least in, uh, you know, CS and AI, which is a good chunk of the Alphacive audience, although it is expanding, um,
+So like a few days later, the whole thing is gonna be contaminated. You can't sterilize it because if you sterilize it, you're gonna kill the good cells together with the wrong cells.
 
-what we're come-- First, if you-- we could sort by readership, you know, we have a good sense of what people are reading, right? So directionally, what are the interesting topics? Um, and then we also just wanted to...
+So the only way to basically have a process that you can actually-- can actually result in a medicine you can infuse in a patient is sterility from day one. And lab processes don't do that.
 
-We, we read a lot of the papers on our own, on our own platform, and so we wanted to highlight some of our favorites there as well. I think when you have a number like forty thousand papers a month,
+Industrial processes are mandated by the FDA, and in fact, inspected by the FDA to be sterile. And that's called, I guess, GMP compliance or good manufacturing practices, right?
 
-it's like very inundating to figure out, especially for a new reader, a newcomer, which is a good chunk of our audience too, where should I pay attention?
+So that's why here you see everything in like electropolished stainless steel. Everything is like a sealed clean room with like filters everywhere, right? Like, that would be total overkill for a lab.
 
-So it's not even the specific papers, but the topics even, like what are the trends there? And so, um, yeah. Uh, yeah. So, uh, we-- I don't know how to cover this apart from just k- kinda go topic by topic. Yeah.
+You can use this in a lab. It's just honestly complete overkill. But this is actually mandated from the point of view of manufacturing.
 
-Um, so- Yeah... the PDF that you guys will be launching hopefully, uh, mostly we, we have the final-ish version here. Um- Yeah... it'll be kind of just this list, right? Like you have done the hard work- Yeah...
+And that's why manufacturing costs explode, because then you need to send people in a clean room, but people are the biggest risk of contamination.
 
-of like... What, what is your criteria? How do you, how do you, how do you determine a top paper? Yeah. So what we did is we first brainstormed what the high level topics should be, um- Yeah...
+So you're sending the dan-- the greatest dangers of the cell to the cells inside the clean room because it's the only way to make the cells.
 
-just based on our own intuition and talking to researchers. And then from there we- Oh, I, I have that here... we kind of... Yeah. Yeah. The initial list, um,
+Which means you're gonna have low yield, super high costs, super high turnover because nobody wants that job. Nobody wants to work in a clean room. It's a terrible job.
 
-the kind of the initial list, uh, was based off of readership on Alphacive. So we just get a good sense when people read on Alphacive, like how-- we, we display it publicly, like how many views a paper gets.
+You can't drink coffee, can't go to the bathroom, right? It's that no natural light, right? It's really a, it's a robot job, right? For all these reasons, you need special robots to do this, right?
 
-Um, and so we, we- Took an initial list based off of that and made sure there were certain numbers per category.
+Obviously, you know, um, uh, you know, when you're discovering stuff, you are free to change a system and processes a little bit, right? Because you can do what's more convenient to you.
 
-And then from there, we kind of talked to researchers in the field that we kind of respected to kind of filter out still some of the-- there were still some slop papers that made, uh, made their way through, um, certain ones that went under the radar that we wanted to feature.
+When you need to manufacture it, you can't change anything. If you can change even just... If you change even a single reagent in a process or a single task, it's a new process that needs to be reapproved, right?
 
-Um, we threw in a couple extra NeurIPS ones in the PDF we sent you, actually, uh, just to make sure that's a nice feature. Yeah, we saw. Like this... It's about 30 of them on here. Yeah. Correct.
+And most likely, the cells are gonna die, by the way, because that's what biology does to you, right? It's like very black magic type, right?
 
-Um, and so yeah- And then we have-... it was kind of a combination of leadership and yeah. Uh, my clanker has gone and found the posters for each of them. Uh- Nice...
+So, like, not only the hardware needs to be substantially better for manufacturing, the software must actually really learn by demonstration, right, from the scientist, and you can't change anything, or you're gonna have regulatory or quality problems.
 
-if they got, if they got some kind of highlight or spotlight, uh, we can go and find them. So I'll, I'll release this- Yeah... whenever, um, we're ready to launch this episode. Um- Yeah. Okay. So, so, okay.
+Okay. So I- Mm... I kinda wanna turn this around because it sounds like what you're describing is actually a plus rather than a minus in terms of robotic automation.
 
-So what are the topics? It's, uh, agents and reliability. It's reasoning- Yep... and post-training. It's inference in systems, uh, which by the way, I, I, I like strongly resonated with this one. Um- Okay...
+So we've had several guests on which have done something related to robotic automation. Mm.
 
-architectures, um, interpretability and safety, evals, open models, uh, diffusion of flow models, robotics, and world models. Yep. It's quite a lot.
+And one theme is like, there is sort of this, um, 80/20 rule where it's actually very easy to automate a lot of scientific automation, but there's this long tail.
 
-[laughs] So it's, it's maybe worth before we even get into any one paper, just talking about the topics themselves. Yes. Um, what's, what's, what, what's going on there? Maybe we can riff on that.
+I kind of think of it as r- like, scientific automation is almost like a, a self-driving car problem, where it was very easy to get, you know, something which kind of worked, but the practice going full, like, going full automation is this very long tail of things you have to solve.
 
-Um, I, I would say this topic list, uh, kind of reflects as an acad...</description>
-      <pubDate>Sun, 06 Dec 2026 05:37:01 +0000</pubDate>
-      <guid>https://www.youtube.com/watch?v=w-qJVSKI0zk</guid>
+Yep. So but when you're saying that, like, you have a rigorous standard that you have to be identical every single time, that's actually almost a plus, which is you don't have to- It is... automate every problem.
+
+Absolutely. You have to automate a specific problem. That's right. That's exactly rig...</description>
+      <pubDate>Mon, 07 Dec 2026 22:44:03 +0000</pubDate>
+      <guid>https://www.youtube.com/watch?v=Ra9R_egIXLQ</guid>
+    </item>
+    <item>
+      <title>@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7</title>
+      <link>https://x.com/swyx/status/2130027441737568402</link>
+      <description>作者：Swyx
+账号：@swyx
+简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
+
+affiliations:
+- @smol_ai
+- @cognition
+- @temporalio
+- @aidotengineer
+- @latentspacepod
+
+@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7</description>
+      <pubDate>Mon, 07 Dec 2026 19:51:30 +0000</pubDate>
+      <guid isPermaLink="false">2130027441737568402</guid>
+    </item>
+    <item>
+      <title>Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy! https://t.co/1C91QUuvBJ</title>
+      <link>https://x.com/joshwoodward/status/2130022205451026576</link>
+      <description>作者：Josh Woodward
+账号：@joshwoodward
+简介：VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
+
+Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy! https://t.co/1C91QUuvBJ</description>
+      <pubDate>Mon, 07 Dec 2026 19:30:42 +0000</pubDate>
+      <guid isPermaLink="false">2130022205451026576</guid>
+    </item>
+    <item>
+      <title>Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores. https://t.co/oadL8NUJku</title>
+      <link>https://x.com/amasad/status/2130021644710396273</link>
+      <description>作者：Amjad Masad
+账号：@amasad
+简介：ceo @replit. civilizationist
+
+Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores. https://t.co/oadL8NUJku</description>
+      <pubDate>Mon, 07 Dec 2026 19:28:28 +0000</pubDate>
+      <guid isPermaLink="false">2130021644710396273</guid>
+    </item>
+    <item>
+      <title>I was going to post a “request for startups” for agents that build autonomous companies.   But they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt</title>
+      <link>https://x.com/rauchg/status/2130009338416951585</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+I was going to post a “request for startups” for agents that build autonomous companies. 
+
+But they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt</description>
+      <pubDate>Mon, 07 Dec 2026 18:39:34 +0000</pubDate>
+      <guid isPermaLink="false">2130009338416951585</guid>
+    </item>
+    <item>
+      <title>Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC</title>
+      <link>https://x.com/rauchg/status/2130002505111400901</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC</description>
+      <pubDate>Mon, 07 Dec 2026 18:12:25 +0000</pubDate>
+      <guid isPermaLink="false">2130002505111400901</guid>
+    </item>
+    <item>
+      <title>Turn your camera roll into promotional videos for your business 🤯  Starting today, Pomelli is adding THREE new video formats:  —Multi-scene promo videos —Highlight reels —Hands-on product demos  Try it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL</title>
+      <link>https://x.com/GoogleLabs/status/2129999575306187070</link>
+      <description>作者：Google Labs
+账号：@GoogleLabs
+简介：Google’s home for our latest AI tools and experiments.
+
+Turn your camera roll into promotional videos for your business 🤯
+
+Starting today, Pomelli is adding THREE new video formats:
+
+—Multi-scene promo videos
+—Highlight reels
+—Hands-on product demos
+
+Try it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL</description>
+      <pubDate>Mon, 07 Dec 2026 18:00:46 +0000</pubDate>
+      <guid isPermaLink="false">2129999575306187070</guid>
+    </item>
+    <item>
+      <title>there's a lot of alpha in muting things that pyo https://t.co/Sw3FDxkvwE</title>
+      <link>https://x.com/thenanyu/status/2129986998673068457</link>
+      <description>作者：Nan Yu
+账号：@thenanyu
+简介：codex @openai. prev @linear
+
+there's a lot of alpha in muting things that pyo https://t.co/Sw3FDxkvwE</description>
+      <pubDate>Mon, 07 Dec 2026 17:10:48 +0000</pubDate>
+      <guid isPermaLink="false">2129986998673068457</guid>
+    </item>
+    <item>
+      <title>Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)</title>
+      <link>https://x.com/joshwoodward/status/2129985085416042684</link>
+      <description>作者：Josh Woodward
+账号：@joshwoodward
+简介：VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
+
+Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)</description>
+      <pubDate>Mon, 07 Dec 2026 17:03:12 +0000</pubDate>
+      <guid isPermaLink="false">2129985085416042684</guid>
+    </item>
+    <item>
+      <title>works on iPhone, iPad, iPhone Duo get it here:  https://t.co/ylBy8Ms5gX</title>
+      <link>https://x.com/ryolu_/status/2129983303457579247</link>
+      <description>作者：Ryo Lu
+账号：@ryolu_
+简介：Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.
+
+works on iPhone, iPad, iPhone Duo
+get it here:
+
+https://t.co/ylBy8Ms5gX</description>
+      <pubDate>Mon, 07 Dec 2026 16:56:07 +0000</pubDate>
+      <guid isPermaLink="false">2129983303457579247</guid>
+    </item>
+    <item>
+      <title>Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph</title>
+      <link>https://x.com/rauchg/status/2129983256737259716</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph</description>
+      <pubDate>Mon, 07 Dec 2026 16:55:56 +0000</pubDate>
+      <guid isPermaLink="false">2129983256737259716</guid>
+    </item>
+    <item>
+      <title>how about high density UI…  on a phone?  ryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo</title>
+      <link>https://x.com/ryolu_/status/2129983077518922230</link>
+      <description>作者：Ryo Lu
+账号：@ryolu_
+简介：Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.
+
+how about high density UI… 
+on a phone?
+
+ryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo</description>
+      <pubDate>Mon, 07 Dec 2026 16:55:13 +0000</pubDate>
+      <guid isPermaLink="false">2129983077518922230</guid>
+    </item>
+    <item>
+      <title>In 1956, the year AI was established as a field, the first major application was an automated theorem prover.  Bertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.”  It only took 70 years.</title>
+      <link>https://x.com/amasad/status/2129955003079250084</link>
+      <description>作者：Amjad Masad
+账号：@amasad
+简介：ceo @replit. civilizationist
+
+In 1956, the year AI was established as a field, the first major application was an automated theorem prover.
+
+Bertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.”
+
+It only took 70 years.</description>
+      <pubDate>Mon, 07 Dec 2026 15:03:40 +0000</pubDate>
+      <guid isPermaLink="false">2129955003079250084</guid>
+    </item>
+    <item>
+      <title>Fastest way to get your phone to panic is to have   a) two overlapping meetings and   b) have agents reading that calendar  Muse, Instinct, Wabi, Dots, Poke, Grok Bot all woke up and mass panicked 😅 https://t.co/q13DPx8k5Q</title>
+      <link>https://x.com/nikunj/status/2129951697485328598</link>
+      <description>作者：Nikunj Kothari
+账号：@nikunj
+简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
+
+Fastest way to get your phone to panic is to have 
+
+a) two overlapping meetings and 
+
+b) have agents reading that calendar
+
+Muse, Instinct, Wabi, Dots, Poke, Grok Bot all woke up and mass panicked 😅 https://t.co/q13DPx8k5Q</description>
+      <pubDate>Mon, 07 Dec 2026 14:50:31 +0000</pubDate>
+      <guid isPermaLink="false">2129951697485328598</guid>
+    </item>
+    <item>
+      <title>AI has real world benefits and we are seeing it in healthcare now   Just scratching the surface https://t.co/TEif4FERvP</title>
+      <link>https://x.com/garrytan/status/2129937329930518559</link>
+      <description>作者：Garry Tan
+账号：@garrytan
+简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+
+AI has real world benefits and we are seeing it in healthcare now 
+
+Just scratching the surface https://t.co/TEif4FERvP</description>
+      <pubDate>Mon, 07 Dec 2026 13:53:26 +0000</pubDate>
+      <guid isPermaLink="false">2129937329930518559</guid>
+    </item>
+    <item>
+      <title>went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance  watch on YouTube: https://t.co/zjROql0yTn</title>
+      <link>https://x.com/ryolu_/status/2129929845006303729</link>
+      <description>作者：Ryo Lu
+账号：@ryolu_
+简介：Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.
+
+went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance
+
+watch on YouTube: https://t.co/zjROql0yTn</description>
+      <pubDate>Mon, 07 Dec 2026 13:23:41 +0000</pubDate>
+      <guid isPermaLink="false">2129929845006303729</guid>
     </item>
   </channel>
 </rss>
