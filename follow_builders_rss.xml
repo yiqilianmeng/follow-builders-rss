@@ -5,7 +5,7 @@
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>聚合 AI 领域建设者的 X、播客和博客内容。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:55:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:58:33 +0000</lastBuildDate>
     <item>
       <title> Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.  After that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chr...</title>
       <link>https://x.com/rauchg/status/2130844732251324793</link>
