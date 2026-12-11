@@ -5,688 +5,587 @@
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>聚合 AI 领域建设者的 X、播客和博客内容。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:35:47 +0000</lastBuildDate>
     <item>
-      <title> Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.  After that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chr...</title>
-      <link>https://x.com/rauchg/status/2130844732251324793</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
+      <title>AI trained on public data should be a public good.  At Replit we were one of the first companies to train coding models back in 22-23, and to me it made obvious ethical sense that since the model was trained on open-source it had to be open-source.  At minimum pretrained base models should be public...</title>
+      <link>https://x.com/amasad/status/2131273343470915880</link>
+      <description>作者：Amjad Masad
+账号：@amasad
+简介：ceo @replit. civilizationist
 
- Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.
+AI trained on public data should be a public good.
 
-After that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome.
+At Replit we were one of the first companies to train coding models back in 22-23, and to me it made obvious ethical sense that since the model was trained on open-source it had to be open-source.
 
-Vercel is already rolling out P-384 certs automatically to have you covered well before this date.
-
-Guidance on https://t.co/rdssnXKWtk has been updated. h/t @MartinShkreli</description>
-      <pubDate>Thu, 10 Dec 2026 01:59:08 +0000</pubDate>
-      <guid isPermaLink="false">2130844732251324793</guid>
+At minimum pretrained base models should be public while companies can keep private models post-trained on private data and environments.</description>
+      <pubDate>Fri, 11 Dec 2026 06:22:16 +0000</pubDate>
+      <guid isPermaLink="false">2131273343470915880</guid>
     </item>
     <item>
-      <title>Make the stakes real: Quantified eval bench on outcomes, cost and latency  Losing team loses headcount and token budget</title>
-      <link>https://x.com/garrytan/status/2130828544985149816</link>
+      <title>Keep open weight models legal https://t.co/Rw7c40ApJx</title>
+      <link>https://x.com/garrytan/status/2131265227027312837</link>
       <description>作者：Garry Tan
 账号：@garrytan
 简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
 
-Make the stakes real: Quantified eval bench on outcomes, cost and latency
-
-Losing team loses headcount and token budget</description>
-      <pubDate>Thu, 10 Dec 2026 00:54:48 +0000</pubDate>
-      <guid isPermaLink="false">2130828544985149816</guid>
+Keep open weight models legal https://t.co/Rw7c40ApJx</description>
+      <pubDate>Fri, 11 Dec 2026 05:50:01 +0000</pubDate>
+      <guid isPermaLink="false">2131265227027312837</guid>
     </item>
     <item>
-      <title>Every startup might need to roll on a new skunk works AI team to disrupt its own codebase every 18 months https://t.co/81ZyAJJfaf</title>
-      <link>https://x.com/garrytan/status/2130828309609255196</link>
-      <description>作者：Garry Tan
-账号：@garrytan
-简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-
-Every startup might need to roll on a new skunk works AI team to disrupt its own codebase every 18 months https://t.co/81ZyAJJfaf</description>
-      <pubDate>Thu, 10 Dec 2026 00:53:52 +0000</pubDate>
-      <guid isPermaLink="false">2130828309609255196</guid>
-    </item>
-    <item>
-      <title>The bottleneck for product development now isn't code, it's human attention.  I think there's been too much focus on shipping 1,000+ PRs and (yes) software factories. I love how @karrisaarinen's Orbit keynote focuses instead on the hard questions that haven't gotten any easier to answer:  → Why was ...</title>
-      <link>https://x.com/petergyang/status/2130828048664871185</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-The bottleneck for product development now isn't code, it's human attention.
-
-I think there's been too much focus on shipping 1,000+ PRs and (yes) software factories. I love how @karrisaarinen's Orbit keynote focuses instead on the hard questions that haven't gotten any easier to answer:
-
-→ Why was this made?
-→ Does it solve anyone's problem?
-→ Does it make the product better?
-→ How do we know?
-
-Excited for @linear's new direction to focus on what actually matters:</description>
-      <pubDate>Thu, 10 Dec 2026 00:52:50 +0000</pubDate>
-      <guid isPermaLink="false">2130828048664871185</guid>
-    </item>
-    <item>
-      <title>It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population.   Our safety and our lives are not a matter of fashion.   We won't stand for it. https://t.co/FE3l8rT1YN</title>
-      <link>https://x.com/garrytan/status/2130826530112864439</link>
-      <description>作者：Garry Tan
-账号：@garrytan
-简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-
-It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population. 
-
-Our safety and our lives are not a matter of fashion. 
-
-We won't stand for it. https://t.co/FE3l8rT1YN</description>
-      <pubDate>Thu, 10 Dec 2026 00:46:48 +0000</pubDate>
-      <guid isPermaLink="false">2130826530112864439</guid>
-    </item>
-    <item>
-      <title>For anyone confused: Nscale (AI infra) is not buying Anyscale (AI infra) unlike Scale (AI Infra) which was acquired, while Scaleway (AI infra) is European like Nscale.   Hope this clears things up!</title>
-      <link>https://x.com/mattturck/status/2130824300663800100</link>
-      <description>作者：Matt Turck
-账号：@mattturck
-简介：VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
-
-For anyone confused: Nscale (AI infra) is not buying Anyscale (AI infra) unlike Scale (AI Infra) which was acquired, while Scaleway (AI infra) is European like Nscale.   Hope this clears things up!</description>
-      <pubDate>Thu, 10 Dec 2026 00:37:56 +0000</pubDate>
-      <guid isPermaLink="false">2130824300663800100</guid>
-    </item>
-    <item>
-      <title>every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx</title>
-      <link>https://x.com/steipete/status/2130804769379995941</link>
-      <description>作者：Peter Steinberger
-账号：@steipete
-简介：Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.
-@OpenClaw🦞 + @OpenAI
-
-every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx</description>
-      <pubDate>Wed, 09 Dec 2026 23:20:20 +0000</pubDate>
-      <guid isPermaLink="false">2130804769379995941</guid>
-    </item>
-    <item>
-      <title>Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw</title>
-      <link>https://x.com/steipete/status/2130803316179484681</link>
-      <description>作者：Peter Steinberger
-账号：@steipete
-简介：Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.
-@OpenClaw🦞 + @OpenAI
-
-Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw</description>
-      <pubDate>Wed, 09 Dec 2026 23:14:33 +0000</pubDate>
-      <guid isPermaLink="false">2130803316179484681</guid>
-    </item>
-    <item>
-      <title>Excited to partner with @GoogleAI to bring, quite literally, the best AI available today to https://t.co/3Z4NESzNKd.   Bring your Google AI Ultra subscription: ① curl -fsSL https://t.co/PSLmoGktfV | bash ② Run /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 https://t.co/hDyMun9GeC</title>
-      <link>https://x.com/rauchg/status/2130797506183467454</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
-
-Excited to partner with @GoogleAI to bring, quite literally, the best AI available today to https://t.co/3Z4NESzNKd. 
-
-Bring your Google AI Ultra subscription:
-① curl -fsSL https://t.co/PSLmoGktfV | bash
-② Run /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 https://t.co/hDyMun9GeC</description>
-      <pubDate>Wed, 09 Dec 2026 22:51:28 +0000</pubDate>
-      <guid isPermaLink="false">2130797506183467454</guid>
-    </item>
-    <item>
-      <title>ⵌ Supporting future builders with Vercel AI  AI is changing how we learn and work. If you're entering today's job market, it can be daunting to face this disruption head-on.  Employers increasingly care less about 'static credentials', and more about your ability to amplify yourself with AI. To dire...</title>
-      <link>https://x.com/rauchg/status/2130788550509830350</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
-
-ⵌ Supporting future builders with Vercel AI
-
-AI is changing how we learn and work. If you're entering today's job market, it can be daunting to face this disruption head-on.
-
-Employers increasingly care less about 'static credentials', and more about your ability to amplify yourself with AI. To direct a symphony of agents. Your ability to put tokens to work.
-
-This creates a catch 22. How are you supposed to get good at using tokens if you have no tokens? 🙃
-
-Vercel is announcing our support for two wonderful organizations to help the builders of tomorrow get an AI head start: @dearcchq and @hackclub.
-
-① We're donating $300,000 in ▲ AI Gateway and v0 credits to https://t.co/rimEtUnIyt by @clarashih. The goal is to help Gen Z jobseekers leverage free AI to accelerate their career goals and land awesome, cutting-edge jobs.
-
-② We're distributing free ▲ AI Gateway Token Pass subscriptions to @hackclub members. Hack Club is the world's largest nonprofit movement of teenagers making cool projects. These teens will help improve our AI tools like fx &amp; eve with their enthusiastic feedback and stress-testing 😁
-
-I owe where I am today to the decision to ship cool stuff on the web, powered by open source tools, as a self-taught kid in Argentina.
-
-AI will help people reach even greater heights. Vercel is here to power that vision.</description>
-      <pubDate>Wed, 09 Dec 2026 22:15:53 +0000</pubDate>
-      <guid isPermaLink="false">2130788550509830350</guid>
-    </item>
-    <item>
-      <title>https://t.co/jpBDffJcOc</title>
-      <link>https://x.com/adityaag/status/2130787575648710656</link>
-      <description>作者：Aditya Agarwal
-账号：@adityaag
-简介：General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
-
-https://t.co/jpBDffJcOc</description>
-      <pubDate>Wed, 09 Dec 2026 22:12:00 +0000</pubDate>
-      <guid isPermaLink="false">2130787575648710656</guid>
-    </item>
-    <item>
-      <title>@NobleMachines @spc More on why we invested https://t.co/vxi8gnHFbZ</title>
-      <link>https://x.com/adityaag/status/2130778831598325805</link>
-      <description>作者：Aditya Agarwal
-账号：@adityaag
-简介：General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
-
-@NobleMachines @spc More on why we invested https://t.co/vxi8gnHFbZ</description>
-      <pubDate>Wed, 09 Dec 2026 21:37:16 +0000</pubDate>
-      <guid isPermaLink="false">2130778831598325805</guid>
-    </item>
-    <item>
-      <title>Moby is built for job sites. It even wears work boots.  Nobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team.   Proud supporters @spc https://t.co/bdsOytHKRR</title>
-      <link>https://x.com/adityaag/status/2130778387258159545</link>
-      <description>作者：Aditya Agarwal
-账号：@adityaag
-简介：General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
-
-Moby is built for job sites. It even wears work boots.
-
-Nobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team. 
-
-Proud supporters @spc https://t.co/bdsOytHKRR</description>
-      <pubDate>Wed, 09 Dec 2026 21:35:30 +0000</pubDate>
-      <guid isPermaLink="false">2130778387258159545</guid>
-    </item>
-    <item>
-      <title>In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked.  I wrote about that sandwich, my grandfather's punch cards, and where I think AI is headed for the New York Times.  I'm not sure where this all goes, but I'm hopeful. https://t....</title>
-      <link>https://x.com/bcherny/status/2130776914809979363</link>
-      <description>作者：Boris Cherny
-账号：@bcherny
-简介：Claude @anthropicai
-
-In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked.
-
-I wrote about that sandwich, my grandfather's punch cards, and where I think AI is headed for the New York Times.
-
-I'm not sure where this all goes, but I'm hopeful. https://t.co/bKrKDD21Pw</description>
-      <pubDate>Wed, 09 Dec 2026 21:29:39 +0000</pubDate>
-      <guid isPermaLink="false">2130776914809979363</guid>
-    </item>
-    <item>
-      <title>Here's my Claude profile with all 5 artifacts that I built over the weekend: https://t.co/CIoG5acNas  1. Dynamic slides  Create and edit beautiful HTML slides that look better than PowerPoint https://t.co/LjQdhYCAFU  2. 3D greeting card  Send a 3D holiday card to your loved ones with a custom messag...</title>
-      <link>https://x.com/petergyang/status/2130769744773132656</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-Here's my Claude profile with all 5 artifacts that I built over the weekend:
-https://t.co/CIoG5acNas
-
-1. Dynamic slides
-
-Create and edit beautiful HTML slides that look better than PowerPoint
-https://t.co/LjQdhYCAFU
-
-2. 3D greeting card
-
-Send a 3D holiday card to your loved ones with a custom message and photo.
-https://t.co/VomA5irZnh
-
-3. Year in review
-
-Create a Year in Review based on all your Claude chats. Private to you only.
-https://t.co/j0dafO4xKX
-
-4. 3D space pinball
-
-What can I say I miss the old Windows 95 space pinball game.
-https://t.co/L0YcCvFpRZ
-
-5. Turbo tails kart racer
-
-A super fun kart racer complete with 4 tracks, power-ups, and more.
-https://t.co/ibV2AN1GxA
-
-If you like these artifacts, please ⭐️ them so more people can find them.
-
-📌 Watch my new tutorial that covers how I built them here: https://t.co/y3y1YLvssc</description>
-      <pubDate>Wed, 09 Dec 2026 21:01:09 +0000</pubDate>
-      <guid isPermaLink="false">2130769744773132656</guid>
-    </item>
-    <item>
-      <title>This is crazy https://t.co/J8YCkv746n</title>
-      <link>https://x.com/joshwoodward/status/2130769342522638603</link>
-      <description>作者：Josh Woodward
-账号：@joshwoodward
-简介：VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
-
-This is crazy https://t.co/J8YCkv746n</description>
-      <pubDate>Wed, 09 Dec 2026 20:59:33 +0000</pubDate>
-      <guid isPermaLink="false">2130769342522638603</guid>
-    </item>
-    <item>
-      <title>I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.</title>
-      <link>https://x.com/AmandaAskell/status/2130754218630041755</link>
-      <description>作者：Amanda Askell
-账号：@AmandaAskell
-简介：Philosopher &amp; ethicist trying to make AI be good @AnthropicAI.
-Personal account. All opinions come from my training data.
-
-I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.</description>
-      <pubDate>Wed, 09 Dec 2026 19:59:27 +0000</pubDate>
-      <guid isPermaLink="false">2130754218630041755</guid>
-    </item>
-    <item>
-      <title>new frontier experiment:  Can AI cover its tracks?  When AIs write they often leak context, the process of getting to an idea, and caveating with irrelevant objections instead of letting the final result stand cleanly for the reader.   We asked: Can an AI reliably detect when this happens?  The answ...</title>
-      <link>https://x.com/danshipper/status/2130750427490578507</link>
-      <description>作者：Dan Shipper
-账号：@danshipper
-简介：ceo @every | the only subscription you need to stay at the edge of AI
-
-new frontier experiment:
-
-Can AI cover its tracks? 
-When AIs write they often leak context, the process of getting to an idea, and caveating with irrelevant objections instead of letting the final result stand cleanly for the reader. 
-
-We asked: Can an AI reliably detect when this happens?
-
-The answer: Yes. Jev can do it really well and very fast—84% accuracy. Tied with Sonnet 5.5 performance
-https://t.co/noEIkCWOxQ</description>
-      <pubDate>Wed, 09 Dec 2026 19:44:23 +0000</pubDate>
-      <guid isPermaLink="false">2130750427490578507</guid>
-    </item>
-    <item>
-      <title>Check out my new Claude profile page with my artifacts here: https://t.co/17PEc6nen3  Please ⭐️ my artifacts if you find them useful or fun to play with.  If you're an Ultra subscriber, claim your profile handle here: https://t.co/xSEKrYlZBc</title>
-      <link>https://x.com/petergyang/status/2130746135551914223</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-Check out my new Claude profile page with my artifacts here: https://t.co/17PEc6nen3
-
-Please ⭐️ my artifacts if you find them useful or fun to play with.
-
-If you're an Ultra subscriber, claim your profile handle here: https://t.co/xSEKrYlZBc</description>
-      <pubDate>Wed, 09 Dec 2026 19:27:20 +0000</pubDate>
-      <guid isPermaLink="false">2130746135551914223</guid>
-    </item>
-    <item>
-      <title>To show an artifact on your company's Explore page, make sure &quot;Show on Explore&quot; is on. On Enterprise plans, Explore is off until an owner turns it on.  On the Ultra plan, claim a username and make your profile public in supported regions.  Read more: https://t.co/snpc3V58Zg</title>
-      <link>https://x.com/claudeai/status/2130738241930481735</link>
-      <description>作者：Claude
-账号：@claudeai
-简介：Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
-
-To show an artifact on your company's Explore page, make sure &quot;Show on Explore&quot; is on. On Enterprise plans, Explore is off until an owner turns it on.
-
-On the Ultra plan, claim a username and make your profile public in supported regions.
-
-Read more: https://t.co/snpc3V58Zg</description>
-      <pubDate>Wed, 09 Dec 2026 18:55:58 +0000</pubDate>
-      <guid isPermaLink="false">2130738241930481735</guid>
-    </item>
-    <item>
-      <title>The public page has ideas from Anthropic and other creators, like a card your whole team can sign, or a garden that grows when a teammate gets a shout-out in Slack.  Browse without logging in: https://t.co/UoKcfWFLRA  The public page isn't available in the EU or UK. https://t.co/7Kn5v4oDRe</title>
-      <link>https://x.com/claudeai/status/2130738238063354047</link>
-      <description>作者：Claude
-账号：@claudeai
-简介：Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
-
-The public page has ideas from Anthropic and other creators, like a card your whole team can sign, or a garden that grows when a teammate gets a shout-out in Slack.
-
-Browse without logging in: https://t.co/UoKcfWFLRA
-
-The public page isn't available in the EU or UK. https://t.co/7Kn5v4oDRe</description>
-      <pubDate>Wed, 09 Dec 2026 18:55:57 +0000</pubDate>
-      <guid isPermaLink="false">2130738238063354047</guid>
-    </item>
-    <item>
-      <title>Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.  Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.  In beta on web and desktop. https://t.co/ZNYEEDOqr5</title>
-      <link>https://x.com/claudeai/status/2130738235211129256</link>
-      <description>作者：Claude
-账号：@claudeai
-简介：Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
-
-Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.
-
-Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.
-
-In beta on web and desktop. https://t.co/ZNYEEDOqr5</description>
-      <pubDate>Wed, 09 Dec 2026 18:55:57 +0000</pubDate>
-      <guid isPermaLink="false">2130738235211129256</guid>
-    </item>
-    <item>
-      <title>My agent usually finds and recommends a different vendor and just gets it done. Their loss. https://t.co/nZpKqNsUCQ</title>
-      <link>https://x.com/steipete/status/2130723997281403093</link>
-      <description>作者：Peter Steinberger
-账号：@steipete
-简介：Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.
-@OpenClaw🦞 + @OpenAI
-
-My agent usually finds and recommends a different vendor and just gets it done. Their loss. https://t.co/nZpKqNsUCQ</description>
-      <pubDate>Wed, 09 Dec 2026 17:59:22 +0000</pubDate>
-      <guid isPermaLink="false">2130723997281403093</guid>
-    </item>
-    <item>
-      <title>new frontier experiment!  Can AI Detect Slop Chop?  Slop chop is the signature flaw of AI-generated writing where every individual sentence sounds crisp and polished, but the sentences don't actually follow from one another.  We asked, can AI detect it? Answer: Yes.  But the method might surprise yo...</title>
-      <link>https://x.com/danshipper/status/2130712074187657332</link>
-      <description>作者：Dan Shipper
-账号：@danshipper
-简介：ceo @every | the only subscription you need to stay at the edge of AI
-
-new frontier experiment!
-
-Can AI Detect Slop Chop?
-
-Slop chop is the signature flaw of AI-generated writing where every individual sentence sounds crisp and polished, but the sentences don't actually follow from one another.
-
-We asked, can AI detect it? Answer: Yes.
-
-But the method might surprise you:
-https://t.co/YXdwavYawE</description>
-      <pubDate>Wed, 09 Dec 2026 17:11:59 +0000</pubDate>
-      <guid isPermaLink="false">2130712074187657332</guid>
-    </item>
-    <item>
-      <title>Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In</title>
-      <link>https://www.youtube.com/watch?v=qnMXWDf4_lQ</link>
-      <description>播客：AI &amp; I by Every
-
-Hey, welcome to the Every Podcast.
-
-I'm Natalia Quintero, and this week, are we in an AI bubble?
-
-Will England, who runs an $18 billion hedge fund called Walleye Capital, says we expect to spend 3.5% of GDP over the next five years on this build-out.
-
-That's more than we spent on highways and electricity.
-
-At Thesis, I asked him and Sequoia's Lauren Reeder where the return on all that spending is coming from.
-
-Vol says AI is close to solving math and code, which feels true, but that doesn't necessarily mean that it's going to then solve the markets.
-
-Lauren, by comparison, thinks that it actually might be exactly how AI gets into the real world.
-
-Let's get into the conversation.
-
-So really excited to be joined by Lauren Reeder, who is a partner at Sequoia Capital.
-
-And there she invests in early stage and seed companies.
-
-Before Sequoia, she spent years building with product leadership roles at Segment and Twilio.
-
-And she's also worked with companies from their first check to later rounds, including Anthropic, who we actually have a lot of friends here from Anthropic today.
-
-We also have Will England, who is the CEO of Walleye Capital and the chief investment officer there as well.
-
-It's an $18 billion hedge fund funding about 100 strategies.
-
-He's also one of the most AI-filled people we've ever worked with.
-
-And when companies ask me about what it looks like for leadership to implement AI, the first person I think of is Will.
-
-He, I think, has done a uniquely phenomenal job making AI a useful tool at his company.
-
-So if any of you find him and have questions about that and are running large companies, I would recommend asking him about that.
-
-So we have the public and the private markets represented here.
-
-And I think one of the questions that this particular conversation intends to sort of dig into is what needs to be true for the prices in AI broadly to make sense?
-
-Lauren?
-
-I mean, look, one thing that's been phenomenal about the last five years is...
-
-from the private markets, we've seen companies scale faster than they ever have.
-
-You have companies like Anthropoc raising at $800 billion earlier this year.
-
-You have,
-
-companies that have reached scales much faster than anyone ever expected.
-
-And I think that with that, with like a few examples in the market of this, I think a lot of people are dreaming very about what they can do.
-
-There's a lot more opportunity of people trying to follow in those footsteps.
-
-I think there is a lot of opportunity and some of it's being realized and it's not, but with thousands of people going after this set, some people are gonna work and some things are not.
-
-And I think not telling the difference, that's really the challenge.
-
-Well, we find there's often a pretty significant disconnect between how the private markets might mark something and then what happens when it actually reaches the public market.
-
-So how are you thinking about pricing and evaluating AI and AI companies?
-
-I'm really glad I'm not a venture capitalist.
-
-That's how it is.
-
-So just for context, and I might be the only person here that works in the environment.
-
-So what we do in our world, first of all, not a normal hedge fund, there's a few business models out there like us where we run a very diversified book.
-
-I'm a mathematician, unfortunately, by background.
-
-And so what I do, a lot of it is about thinking in distribution of outcomes as opposed to a spot estimate.
-
-And the reason I really would not enjoy being a venture capitalist is a lot of that business is about working with people that are going to make, in some cases, pretty outlandish, almost binary claims.
-
-Like, this is going to happen.
-
-That is not going to happen.
-
-And when you work in what I call the real world of actual prices moving up and down every day, you have to think of the distribution of outcomes as opposed to just a spot estimate.
-
-And I find that people really confuse us, too, actually.
-
-So I appreciate what you're saying, and I'm very AI-pilled.
-
-I think there's a lot more people AI-pilled than me, but I have the benefit of being the devil and dictator of not a small business, so we can just sort of do things.
-
-So that's been pretty fun with a lot of resources.
-
-But yeah, generally speaking,
-
-I'm both very bullish and optimistic, and at the same time, pretty skeptical of a lot of stuff that's out there, because it's not all gonna work.
-
-Things are gonna be very spiky.
-
-Someone that has my seed at an even larger fund recently got a lot,
-
-lot of commentary for saying we are almost certainly in a bubble.
-
-I very much agree, but it's not evenly distributed.
-
-And so actually doing the work to understanding what's real or what's not, as opposed to the sort of the outlandish claim of like, everything's going to totally be okay.
-
-And the unicorns are going to magically fall from the side.
-
-I'd like to see more people think like that.
-
-Cause that is the way the actual real finance works when you have, you know, marked market traded glasses.
-
-So yeah.
-
-And how is that reflected in, in, you know, the investments that you're making as,
-
-or the way that you're thinking about the strategies that you back at Walleye?
-
-Sure.
-
-There's a portion of what we do, which is, you know, heavily driven by computers.
-
-So we don't care.
-
-You know, it's very short term.
-
-We're not thinking of sort of big, big themes all the way out to a spectrum.
-
-You know, we back a lot of people that are thinking, you know, as investors.
-
-And I'd almost say like people in private markets, they're allocating risk.
-
-I wouldn't even say that's like investing, which is still very, very hard to do.
-
-But effectively, you're aiming at a target that's,
-
-very, very far downrange.
-
-So you're really allocating risk, which you've got to be right.
-
-And that's the whole thing.
-
-Investors in the public markets can move their feet around a lot.
-
-And so when you're investing in that type of environment, there's a sense of...
-
-getting the fundamentals right about where's the value actually accruing.
-
-And we can talk about that.
-
-It's interesting because the NASDAQ is down 5% right now.
-
-So remember, it doesn't always go one way.
-
-But there's also this tactical element of what is already priced in, which is why I think your question is an interesting one of like, you can be right in terms of what's going to happen in the real world and still lose a lot of money in financial assets if you get the timing wrong.
-
-And so I really asked the question of, if something seems obvious and other people know that, then that might not actually be a good idea.
-
-So what do we actually do?
-
-And what are those teams are doing?
-
-Like we run relative value books.
-
-You know, people are long stacks or short stacks.
-
-I would argue doing the service of bringing sanity to the market as a whole, people have different views on that.
-
-But the overall idea is, is allocating capital towards businesses that over time are going to, you know,
-
-perform compound earnings, grow.
-
-There's going to be tailwinds and businesses that are,
-
-If you don't think you'll do that, then you don't have exposure to, in some cases, have exposure to them networking.
-
-But the reality of how you do that day to day, like it's a lot of game theory, a lot of game theory.
-
-So you can't just have these long-term thesis and close your eyes, you'll absolutely get your face ripped off.
-
-So there's sort of that aspect, thinking about the investment process, and then there's also elements of like what I do, we have about 500 people, a lot of high powered, highly paid, very nerdy people.
-
-And so we wanna make them as productive as possible.
-
-So there's huge aspects of everything from how we make
-
-everyone just more productive, like a lot of companies, and generally speaking, be AI native, all the way out to some of our human fundamental driven processes, how do we replace either aspects or all of what they're doing with a robot?
-
-Like that's becoming more and more of a real thing as th...</description>
-      <pubDate>Wed, 09 Dec 2026 17:00:24 +0000</pubDate>
-      <guid>https://www.youtube.com/watch?v=qnMXWDf4_lQ</guid>
-    </item>
-    <item>
-      <title>you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case  for either direction (and more; as open ended as intelligence is) https://t.co/Q4FaySZ09X https://t.co/EUvIqtB18y</title>
-      <link>https://x.com/swyx/status/2130672517320949942</link>
-      <description>作者：Swyx
-账号：@swyx
-简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
-
-affiliations:
-- @smol_ai
-- @cognition
-- @temporalio
-- @aidotengineer
-- @latentspacepod
-
-you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case  for either direction (and more; as open ended as intelligence is) https://t.co/Q4FaySZ09X https://t.co/EUvIqtB18y</description>
-      <pubDate>Wed, 09 Dec 2026 14:34:48 +0000</pubDate>
-      <guid isPermaLink="false">2130672517320949942</guid>
-    </item>
-    <item>
-      <title>https://t.co/RgYHc21iyt kind of a cool ranking but we dont do as well as we should given our focus on engineers  https://t.co/HX5s9RYFym https://t.co/qM1CG9rrdX</title>
-      <link>https://x.com/swyx/status/2130668728190894114</link>
-      <description>作者：Swyx
-账号：@swyx
-简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
-
-affiliations:
-- @smol_ai
-- @cognition
-- @temporalio
-- @aidotengineer
-- @latentspacepod
-
-https://t.co/RgYHc21iyt kind of a cool ranking but we dont do as well as we should given our focus on engineers
-
-https://t.co/HX5s9RYFym https://t.co/qM1CG9rrdX</description>
-      <pubDate>Wed, 09 Dec 2026 14:19:45 +0000</pubDate>
-      <guid isPermaLink="false">2130668728190894114</guid>
-    </item>
-    <item>
-      <title>There's been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their page prioritizing &quot;new follows&quot; which were gamed to shit.  This cleared out a lot of obvious junk - &quot;Tomorrow, Today by Shekhar Natarajan&quot; used to be th...</title>
-      <link>https://x.com/swyx/status/2130639720166404205</link>
-      <description>作者：Swyx
-账号：@swyx
-简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
-
-affiliations:
-- @smol_ai
-- @cognition
-- @temporalio
-- @aidotengineer
-- @latentspacepod
-
-There's been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their page prioritizing &quot;new follows&quot; which were gamed to shit.
-
-This cleared out a lot of obvious junk - &quot;Tomorrow, Today by Shekhar Natarajan&quot; used to be the #1 technology podcast in the US - and even took us down a few notches but overall the new rankings now look much better for a broad based ranking of show quality and influence among tech obsessed people.
-
-shoutout to @nlw for consistent daily execution that somehow beat @lexfridman, and kudos to @eriktorenberg for gaining a few points in the top 10, and @TBPN beating @dwarkesh_sp and @lennysan  somehow.
-
-In the second page, @latentspacepod now beats our friends at @Last_Week_in_AI , @syntaxfm and @ycombinator. All great pods i follow for AI news and interviews! different parts of the elephant</description>
-      <pubDate>Wed, 09 Dec 2026 12:24:29 +0000</pubDate>
-      <guid isPermaLink="false">2130639720166404205</guid>
-    </item>
-    <item>
-      <title>custom views are now in Notion!  i prototyped this back in 2024 with Cursor and Claude 3.5. defining your own views with code was one of the last missing lego blocks in the Notion universe.  long overdue, glad it’s here 💛 https://t.co/VjRhPJu6EK https://t.co/utS2l6i4wP</title>
-      <link>https://x.com/ryolu_/status/2130575864945602692</link>
-      <description>作者：Ryo Lu
-账号：@ryolu_
-简介：Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.
-
-custom views are now in Notion!
-
-i prototyped this back in 2024 with Cursor and Claude 3.5. defining your own views with code was one of the last missing lego blocks in the Notion universe.
-
-long overdue, glad it’s here 💛 https://t.co/VjRhPJu6EK https://t.co/utS2l6i4wP</description>
-      <pubDate>Wed, 09 Dec 2026 08:10:45 +0000</pubDate>
-      <guid isPermaLink="false">2130575864945602692</guid>
-    </item>
-    <item>
-      <title>TIL I dont have a real job https://t.co/eXb8Nb1En8</title>
-      <link>https://x.com/thenanyu/status/2130568202547839252</link>
-      <description>作者：Nan Yu
-账号：@thenanyu
-简介：codex @openai. prev @linear
-
-TIL I dont have a real job https://t.co/eXb8Nb1En8</description>
-      <pubDate>Wed, 09 Dec 2026 07:40:18 +0000</pubDate>
-      <guid isPermaLink="false">2130568202547839252</guid>
-    </item>
-    <item>
-      <title>My favorite prompt when trying to craft the right text at the end of an essay..  “read it out aloud, make sure every sentence sings. tell me where it doesn’t”  In my limited evals, it works soooo much better than anything else to help it get the right message across.   Even though it does feel might...</title>
-      <link>https://x.com/nikunj/status/2130565589131477298</link>
+      <title>Excited to head home (Ahmedabad) after what seems like an eon.   (Sent in the ✈️ courtesy @Starlink) https://t.co/WdvJeGRqHe</title>
+      <link>https://x.com/nikunj/status/2131236854351704359</link>
       <description>作者：Nikunj Kothari
 账号：@nikunj
 简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
 
-My favorite prompt when trying to craft the right text at the end of an essay..
+Excited to head home (Ahmedabad) after what seems like an eon. 
 
-“read it out aloud, make sure every sentence sings. tell me where it doesn’t”
+(Sent in the ✈️ courtesy @Starlink) https://t.co/WdvJeGRqHe</description>
+      <pubDate>Fri, 11 Dec 2026 03:57:17 +0000</pubDate>
+      <guid isPermaLink="false">2131236854351704359</guid>
+    </item>
+    <item>
+      <title>Pushing releases while ignoring security reports is pretty wild.  238 million downloads per month. https://t.co/qLikiy4HvO</title>
+      <link>https://x.com/steipete/status/2131220746634695036</link>
+      <description>作者：Peter Steinberger
+账号：@steipete
+简介：Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.
+@OpenClaw🦞 + @OpenAI
 
-In my limited evals, it works soooo much better than anything else to help it get the right message across. 
+Pushing releases while ignoring security reports is pretty wild. 
+238 million downloads per month. https://t.co/qLikiy4HvO</description>
+      <pubDate>Fri, 11 Dec 2026 02:53:16 +0000</pubDate>
+      <guid isPermaLink="false">2131220746634695036</guid>
+    </item>
+    <item>
+      <title>LinkedIn is so trash with the AI slop.   At least with X I can have my Grok @bot blocking all the AI slop reply douches.   I swear we're going to see the death of social media if this doesn't come under control soon. https://t.co/9jKRd7vjW1</title>
+      <link>https://x.com/petergyang/status/2131199082932977989</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
 
-Even though it does feel mighty absurd that I’m asking a computer to do it “aloud” and understand what “sings” means 😅</description>
-      <pubDate>Wed, 09 Dec 2026 07:29:55 +0000</pubDate>
-      <guid isPermaLink="false">2130565589131477298</guid>
+LinkedIn is so trash with the AI slop. 
+
+At least with X I can have my Grok @bot blocking all the AI slop reply douches. 
+
+I swear we're going to see the death of social media if this doesn't come under control soon. https://t.co/9jKRd7vjW1</description>
+      <pubDate>Fri, 11 Dec 2026 01:27:11 +0000</pubDate>
+      <guid isPermaLink="false">2131199082932977989</guid>
+    </item>
+    <item>
+      <title>NIMBYs gonna NIMBY https://t.co/O3ELpty0PW</title>
+      <link>https://x.com/garrytan/status/2131197890781679832</link>
+      <description>作者：Garry Tan
+账号：@garrytan
+简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+
+NIMBYs gonna NIMBY https://t.co/O3ELpty0PW</description>
+      <pubDate>Fri, 11 Dec 2026 01:22:27 +0000</pubDate>
+      <guid isPermaLink="false">2131197890781679832</guid>
+    </item>
+    <item>
+      <title>model intelligence is growing exponentially. can our larp game keep up ?  it’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p...</title>
+      <link>https://x.com/realmadhuguru/status/2131193127457403283</link>
+      <description>作者：Madhu Guru
+账号：@realmadhuguru
+简介：Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.
+
+model intelligence is growing exponentially. can our larp game keep up ?
+
+it’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p = bqp .
+
+but our larping needs to generalize across domains. 
+
+soon there will be breakthroughs in biology, medicine, and materials science. 
+
+we’ll need to develop strong opinions on all of them within hours.
+
+prepare.</description>
+      <pubDate>Fri, 11 Dec 2026 01:03:31 +0000</pubDate>
+      <guid isPermaLink="false">2131193127457403283</guid>
+    </item>
+    <item>
+      <title>product manager https://t.co/mipmcMw4ux</title>
+      <link>https://x.com/thenanyu/status/2131187733632803158</link>
+      <description>作者：Nan Yu
+账号：@thenanyu
+简介：codex @openai. prev @linear
+
+product manager https://t.co/mipmcMw4ux</description>
+      <pubDate>Fri, 11 Dec 2026 00:42:05 +0000</pubDate>
+      <guid isPermaLink="false">2131187733632803158</guid>
+    </item>
+    <item>
+      <title>I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something with the harness akin to the jump from Gemini 3.5 to Neon.</title>
+      <link>https://x.com/petergyang/status/2131183066236465495</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something with the harness akin to the jump from Gemini 3.5 to Neon.</description>
+      <pubDate>Fri, 11 Dec 2026 00:23:33 +0000</pubDate>
+      <guid isPermaLink="false">2131183066236465495</guid>
+    </item>
+    <item>
+      <title>So Datadog built a database on ClickHouse's turf; ClickHouse had been building into Datadog's turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp;amp; ClickHouse, and Microsoft competes &amp;amp; partners with all of them  Follow for more helpful data infra clarification https://t.co...</title>
+      <link>https://x.com/mattturck/status/2131170165882773775</link>
+      <description>作者：Matt Turck
+账号：@mattturck
+简介：VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
+
+So Datadog built a database on ClickHouse's turf; ClickHouse had been building into Datadog's turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp;amp; ClickHouse, and Microsoft competes &amp;amp; partners with all of them
+
+Follow for more helpful data infra clarification https://t.co/ky3Sz145kU</description>
+      <pubDate>Thu, 10 Dec 2026 23:32:17 +0000</pubDate>
+      <guid isPermaLink="false">2131170165882773775</guid>
+    </item>
+    <item>
+      <title>I basically only read my emails through my agents now but @rsg's app might just bring me back to visit my inbox.  It's beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/Android.  Not a paid promo I just like the app 🙂 https://t.co/yCONaR6x6e https://t.co...</title>
+      <link>https://x.com/petergyang/status/2131165678736740736</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+I basically only read my emails through my agents now but @rsg's app might just bring me back to visit my inbox.
+
+It's beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/Android.
+
+Not a paid promo I just like the app 🙂 https://t.co/yCONaR6x6e https://t.co/dZWBGN9DGZ</description>
+      <pubDate>Thu, 10 Dec 2026 23:14:27 +0000</pubDate>
+      <guid isPermaLink="false">2131165678736740736</guid>
+    </item>
+    <item>
+      <title>What else should we improvel? https://t.co/KntPA2mMe7</title>
+      <link>https://x.com/thsottiaux/status/2131157105940038072</link>
+      <description>作者：Thibault Sottiaux
+账号：@thsottiaux
+简介：Codex &amp; ChatGPT @OpenAI
+
+What else should we improvel? https://t.co/KntPA2mMe7</description>
+      <pubDate>Thu, 10 Dec 2026 22:40:23 +0000</pubDate>
+      <guid isPermaLink="false">2131157105940038072</guid>
+    </item>
+    <item>
+      <title>Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9</title>
+      <link>https://x.com/thsottiaux/status/2131156698006159392</link>
+      <description>作者：Thibault Sottiaux
+账号：@thsottiaux
+简介：Codex &amp; ChatGPT @OpenAI
+
+Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9</description>
+      <pubDate>Thu, 10 Dec 2026 22:38:46 +0000</pubDate>
+      <guid isPermaLink="false">2131156698006159392</guid>
+    </item>
+    <item>
+      <title>Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</title>
+      <link>https://www.youtube.com/watch?v=BSh9_j5MtOA</link>
+      <description>播客：Latent Space
+
+Um, so we, we started Lovable with, uh, really the vision, the, the last piece of software. I thought, &quot;Okay, I'll, I'll go and create this thing, and then it will create everything else and, and we're done.&quot;
+
+It, it honestly didn't quite work. It's 2026, you guys are a 20 plus billion dollar company now. Hey everyone. Today we're coming to you live from NeurIPS in Sydney, where we've just done AEI Sydney.
+
+It was a beautiful conference, so you all go check out the live stream.
+
+But we're gonna bring you one of our episodes from AEI Code today with Fabian Hadin, CTO and co-founder of Lovable, which is one of the fastest growing coding agents and software factories in history.
+
+They've now raised at a $13 billion valuation across 600 million in annualized revenues, and their users have built over 70 million projects getting over a billion visits a month.
+
+They are some of the largest sort of traditional companies, but also tech companies using them, and I think it's really unappreciated how much AI engineering they've been doing.
+
+So we go into a little bit about their AEI Code talk, how they've been creating some really innovative technology under the hood to make the process of vibe coding your business, your cloud, your front end much easier, and it's just really impressive how much they've done in the back end that you may not necessarily see on the front end because that's not their target audience.
+
+You are not their target audience as engineers. But they definitely need engineers, and that's why they're doing this.
+
+[laughs] One of their most impressive stories is how they basically vibe coded a complete Rust rewrite of Vite, uh, called Orange Juice, which is a really fun anecdote, but also just like the really interesting forking dynamics that they've had to implement just to accommodate the agent workloads that people who are non-technical and Lovable users or technical who are just want to build their businesses online.
+
+So in some sense, this is a very, very ambitious combination of Stripe and Wix and Squarespace and WordPress and just your own app, and I think that's w- something that I did not get about Lovable until way too late, which is that this whole trend of SaaS apocalypse, kill my SaaS and internal tooling or external facing websites, it's all the same shape of thing, and Lovable has built the cloud, the business infrastructure.
+
+Like towards the end, we even talk about how Lovable's gonna get into the business of helping you to register your business and make your first dollar on the internet.
+
+That is a very ambitious scope, and I was glad to really sit down with Fabian to learn about this. You can also watch his talk as well. Hey, this is editing Swix. Just a quick addendum.
+
+I forgot to mention that this is our first joint podcast with Scott Tolinski of Syntax.fm. I'm very excited to do that. Why? For two reasons.
+
+One, Scott is a great developer, educator, teacher, and also I learned to code with him and with Syntax.fm in my ears when he started something like 10 years ago, which is absurd in my mind.
+
+They're also a top engineering podcast, and I highly recommend you listen to him.
+
+But perhaps also of interest to you is that Scott gave a really good talk at AEI Code where he talked about why he feels more productive, but he's also feels exhausted and the mental health of AEI Code.
+
+And mental health is something I do make a point to call out every now and then.
+
+It's obviously not our core topic, but it is important in terms of managing your overall sanity and productivity and your feelings about what it's like to be involved in the industry in this point in sing- in singularity.
+
+So I highly recommend checking out that talk. That's the other deep voice that you heard. That's El Toro Loco. Now one more thing. This episode is brought to you by Deepgram.
+
+If you're building a voice agent, you need to keep it up with how people actually talk. That means understanding words in context and keeping latency low enough for a conversation to flow.
+
+That's what Deepgram's speech models and real-time infrastructure are built for.
+
+More than 5,000 organizations use the speech-to-text, text-to-speech and voice agent APIs in production, and the focus is accuracy, low latency and cost efficiency so you can build and run voice experiences at scale.
+
+You can use the cloud APIs or deploy it yourself, including on premises. And there's an offer on Flux text-to-speech. Spend a dollar, get a dollar in credits, up to $500.
+
+To sign up for free or find out more, go to deepgram.com/contextiseverything, where Deepgram context is everything. Thanks to Deepgram for helping to provide context to this episode. Let's get right into it.
+
+[upbeat music] Okay, um, end of day two of AEI, uh, Code, and we're h- here with a special pod, kind of crossover pod with us and Scott Tolinski from Syntax. Welcome. What's up?
+
+[laughs] Um, and our special guest, Fabian from Lovable. Thanks for having me. Um, Fabian, you just gave your keynote. Um, it was very impressive.
+
+I actually didn't know what I was expecting when I was inviting a Lovable talk. All I knew was that it's AEI Code, it's 2026. You guys are a 20 plus billion dollar company now. Um, I have to invite you guys.
+
+[laughs] That, that's a bit of an e- exaggeration, but, uh- [laughs]... we, we'll take it. Yeah. I think, I think, I think you should also do the flex on Lovable, like, you know, how is Lovable last piece of software?
+
+Like give your, give your state of Lovable. Yeah, yeah. Well, um, so we, we started Lovable with, uh, really the vision, uh, that we summarized in this, uh, catchphrase, the, the last piece of software.
+
+And the meaning was really that, um, for me personally, it was about the last piece of software that I will ever write.
+
+I thought, &quot;Okay, I'll, I'll go and create this thing, and then it will create everything else and, and we're done.&quot; Uh, but also the last piece of software that you would ever need, right?
+
+Because, uh, you could generate the kind of like generative UI, uh, software on, on demand. And so in both of those kind of perspectives, uh, it's the, it's the last piece of software.
+
+And, and when we started, it, it honestly didn't quite work. Uh, you could create like simple kind of front end prototypes, um, but, um, uh, not really what we wanted it to be.
+
+Um, but we kind of believed that the, the technology would continue evolving, um, and it has.
+
+And today it's at a place where like it's, it's almost magical in, in, in what you can create with it and you're just looking at this chat, uh, and this preview that, that you're working with and you're kind of just typing and you're building.
+
+And, uh, before, you know, I'm, I'm kind of, um, uh, I'm kind of hurt from iterating before, uh, like two, three years ago, uh, where it was really hard building these things.
+
+But, but now it's just like, it just keeps on going and you ask for something and it just does it. Uh, uh, and often like error-free.
+
+And so, um, seeing, seeing anyone like using this and picking it up without like prior skills coding is, uh, is really amazing and I would say the thing that, uh, keeps our team going and it's, it's super motivating to see.
+
+Yeah. One, one thing I noticed about Lovable is that you seem to capture the, the normie audience of, of like my neighbor was talking about building something- Mm-hmm... with Lovable. Non-technical.
+
+They started a business. They're like, &quot;Oh, I just used Lovable to, to create this.&quot; Uh, is that something you all have like deeply cultivated that experience?
+
+Well, um, we set out, um, with the belief that, uh, with this technology, you wouldn't actually have to have a prior, um, knowledge of, of writing code. Mm-hmm.
+
+Um, and so, yeah, we kind of chose to brand a bit after, after that to be something quite a- approachable. Um, but we've also, um, you know...
+
+It's kind of hard, uh, having your cake and eating it too, but we also believe, right, that this, u...</description>
+      <pubDate>Thu, 10 Dec 2026 21:51:50 +0000</pubDate>
+      <guid>https://www.youtube.com/watch?v=BSh9_j5MtOA</guid>
+    </item>
+    <item>
+      <title>This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube:  https://t.co/45YbXNnKpW</title>
+      <link>https://x.com/mattturck/status/2131126602989760644</link>
+      <description>作者：Matt Turck
+账号：@mattturck
+简介：VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
+
+This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube:
+
+https://t.co/45YbXNnKpW</description>
+      <pubDate>Thu, 10 Dec 2026 20:39:11 +0000</pubDate>
+      <guid isPermaLink="false">2131126602989760644</guid>
+    </item>
+    <item>
+      <title>&quot;Every piece of software will need to be continuously rewritten&quot;: my conversation with @matanSF, CEO of @factory   0:58 AI vs. encryption: worry, but don't panic 3:53 &quot;Haul ass&quot;: how urgent is the migration? 5:22 Factory shipped an open-source fix in 24 hours 7:03 Why agents crush needle-in-a-haysta...</title>
+      <link>https://x.com/mattturck/status/2131126601186189373</link>
+      <description>作者：Matt Turck
+账号：@mattturck
+简介：VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
+
+&quot;Every piece of software will need to be continuously rewritten&quot;: my conversation with @matanSF, CEO of @factory 
+
+0:58 AI vs. encryption: worry, but don't panic
+3:53 &quot;Haul ass&quot;: how urgent is the migration?
+5:22 Factory shipped an open-source fix in 24 hours
+7:03 Why agents crush needle-in-a-haystack work
+10:16 Why engineers will become security engineers
+10:58 Are AI models too powerful to release fast?
+13:18 Why all software will be rewritten, nonstop
+15:30 Software factories: you already have one
+18:58 Why bragging about 50 agents misses the point
+22:17 The IDE isn't dead, but it's not the future
+29:09 Where enterprises start: cyber comes first
+32:15 More code, same output: the review bottleneck
+33:45 Why coding was never the hard part of software
+37:41 Agents that run for weeks: Missions, Workstreams
+40:48 Beating context rot in long-running agents
+42:46 Should agents approve other agents' code?
+44:11 Why model-agnostic harnesses perform better
+46:19 MCP tools or a sandbox? Give agents a computer
+47:29 Will the model labs swallow the harness?
+49:05 Do enterprises actually use open models? 
+51:00 Open vs. closed: how enterprises really choose
+55:39 In parts of Factory, 70% of code is AI-written
+56:42 A foot in both worlds: frontier and enterprise
+58:41 Think 2x, not 10%: who wins with agents
+1:00:58 &quot;Live every moment to the point of tears&quot;</description>
+      <pubDate>Thu, 10 Dec 2026 20:39:10 +0000</pubDate>
+      <guid isPermaLink="false">2131126601186189373</guid>
+    </item>
+    <item>
+      <title>In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face.  COME AND TRACE IT. https://t.co/dZoUmMd8id</title>
+      <link>https://x.com/amasad/status/2131109776130252818</link>
+      <description>作者：Amjad Masad
+账号：@amasad
+简介：ceo @replit. civilizationist
+
+In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face.
+
+COME AND TRACE IT. https://t.co/dZoUmMd8id</description>
+      <pubDate>Thu, 10 Dec 2026 19:32:19 +0000</pubDate>
+      <guid isPermaLink="false">2131109776130252818</guid>
+    </item>
+    <item>
+      <title>I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.  Really excited that it...</title>
+      <link>https://x.com/bcherny/status/2131105499487887415</link>
+      <description>作者：Boris Cherny
+账号：@bcherny
+简介：Claude @anthropicai
+
+I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.
+
+Really excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.</description>
+      <pubDate>Thu, 10 Dec 2026 19:15:19 +0000</pubDate>
+      <guid isPermaLink="false">2131105499487887415</guid>
+    </item>
+    <item>
+      <title>Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1</title>
+      <link>https://x.com/garrytan/status/2131100120309694571</link>
+      <description>作者：Garry Tan
+账号：@garrytan
+简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+
+Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1</description>
+      <pubDate>Thu, 10 Dec 2026 18:53:57 +0000</pubDate>
+      <guid isPermaLink="false">2131100120309694571</guid>
+    </item>
+    <item>
+      <title>Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next.  Get the app: https://t.co/kNwzHHeqCg Read more: https://t.co/Y2v5T3fI9o</title>
+      <link>https://x.com/claudeai/status/2131090980371575010</link>
+      <description>作者：Claude
+账号：@claudeai
+简介：Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
+
+Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next.
+
+Get the app: https://t.co/kNwzHHeqCg
+Read more: https://t.co/Y2v5T3fI9o</description>
+      <pubDate>Thu, 10 Dec 2026 18:17:38 +0000</pubDate>
+      <guid isPermaLink="false">2131090980371575010</guid>
+    </item>
+    <item>
+      <title>Many early users enjoy having a separate app that's built for coordinating their work across Claude.  You can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.</title>
+      <link>https://x.com/claudeai/status/2131090978971033981</link>
+      <description>作者：Claude
+账号：@claudeai
+简介：Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
+
+Many early users enjoy having a separate app that's built for coordinating their work across Claude.
+
+You can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.</description>
+      <pubDate>Thu, 10 Dec 2026 18:17:37 +0000</pubDate>
+      <guid isPermaLink="false">2131090978971033981</guid>
+    </item>
+    <item>
+      <title>Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.  It's still designed to ask for your approval before higher-risk actions like payments and deletions. https://t.co/SCvqsFdNpy</title>
+      <link>https://x.com/claudeai/status/2131090975585914994</link>
+      <description>作者：Claude
+账号：@claudeai
+简介：Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
+
+Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.
+
+It's still designed to ask for your approval before higher-risk actions like payments and deletions. https://t.co/SCvqsFdNpy</description>
+      <pubDate>Thu, 10 Dec 2026 18:17:36 +0000</pubDate>
+      <guid isPermaLink="false">2131090975585914994</guid>
+    </item>
+    <item>
+      <title>Cool use case of Missions https://t.co/FM0LnIe3ga</title>
+      <link>https://x.com/amasad/status/2131086456257167603</link>
+      <description>作者：Amjad Masad
+账号：@amasad
+简介：ceo @replit. civilizationist
+
+Cool use case of Missions https://t.co/FM0LnIe3ga</description>
+      <pubDate>Thu, 10 Dec 2026 17:59:39 +0000</pubDate>
+      <guid isPermaLink="false">2131086456257167603</guid>
+    </item>
+    <item>
+      <title>@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/wePnOvERaw forward to host neurips in sf</title>
+      <link>https://x.com/swyx/status/2131084461878235156</link>
+      <description>作者：Swyx
+账号：@swyx
+简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
+
+affiliations:
+- @smol_ai
+- @cognition
+- @temporalio
+- @aidotengineer
+- @latentspacepod
+
+@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/wePnOvERaw forward to host neurips in sf</description>
+      <pubDate>Thu, 10 Dec 2026 17:51:44 +0000</pubDate>
+      <guid isPermaLink="false">2131084461878235156</guid>
+    </item>
+    <item>
+      <title>We made much harder, stealth @nextjs evals with @harborframework (which powers terminal-bench).  We based them on the hardest internal problems we've solved in @vercel codebases, like subtle edge cases that led to product defects.  The data confirms the vibes. Fable is the smartest model in the worl...</title>
+      <link>https://x.com/rauchg/status/2131082259918938388</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+We made much harder, stealth @nextjs evals with @harborframework (which powers terminal-bench).
+
+We based them on the hardest internal problems we've solved in @vercel codebases, like subtle edge cases that led to product defects.
+
+The data confirms the vibes. Fable is the smartest model in the world by IQ. Neon is the best price-performance, most effective model you can get today.
+
+But models have a long way to go still. Our job has shifted from &quot;DX engineering&quot; to &quot;eval engineering,&quot; to get the agents to perform the best they can.</description>
+      <pubDate>Thu, 10 Dec 2026 17:42:59 +0000</pubDate>
+      <guid isPermaLink="false">2131082259918938388</guid>
+    </item>
+    <item>
+      <title>ok who do i gotta ask to host NeurIPS 2027 satellite in SF?  we host good conferences https://t.co/t94UzxRJmP</title>
+      <link>https://x.com/swyx/status/2131082118365319305</link>
+      <description>作者：Swyx
+账号：@swyx
+简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
+
+affiliations:
+- @smol_ai
+- @cognition
+- @temporalio
+- @aidotengineer
+- @latentspacepod
+
+ok who do i gotta ask to host NeurIPS 2027 satellite in SF?
+
+we host good conferences https://t.co/t94UzxRJmP</description>
+      <pubDate>Thu, 10 Dec 2026 17:42:25 +0000</pubDate>
+      <guid isPermaLink="false">2131082118365319305</guid>
+    </item>
+    <item>
+      <title>every company needs a frontier team 🎯 https://t.co/aLkyUqDC5N</title>
+      <link>https://x.com/danshipper/status/2131080867108069781</link>
+      <description>作者：Dan Shipper
+账号：@danshipper
+简介：ceo @every | the only subscription you need to stay at the edge of AI
+
+every company needs a frontier team 🎯 https://t.co/aLkyUqDC5N</description>
+      <pubDate>Thu, 10 Dec 2026 17:37:26 +0000</pubDate>
+      <guid isPermaLink="false">2131080867108069781</guid>
+    </item>
+    <item>
+      <title>We've heard your feedback about the app becoming too complex and the design team has done a big round of simplification.  Things are starting to feel much nicer in codex and we will continue to push the quality and usability bar further https://t.co/1qZtIGcSjt</title>
+      <link>https://x.com/thenanyu/status/2131080812401737931</link>
+      <description>作者：Nan Yu
+账号：@thenanyu
+简介：codex @openai. prev @linear
+
+We've heard your feedback about the app becoming too complex and the design team has done a big round of simplification.
+
+Things are starting to feel much nicer in codex and we will continue to push the quality and usability bar further https://t.co/1qZtIGcSjt</description>
+      <pubDate>Thu, 10 Dec 2026 17:37:13 +0000</pubDate>
+      <guid isPermaLink="false">2131080812401737931</guid>
+    </item>
+    <item>
+      <title>https://t.co/adTKC3n5km</title>
+      <link>https://x.com/joshwoodward/status/2131074440427688400</link>
+      <description>作者：Josh Woodward
+账号：@joshwoodward
+简介：VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
+
+https://t.co/adTKC3n5km</description>
+      <pubDate>Thu, 10 Dec 2026 17:11:54 +0000</pubDate>
+      <guid isPermaLink="false">2131074440427688400</guid>
+    </item>
+    <item>
+      <title>Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music. https://t.co/8kdSgSrBxB</title>
+      <link>https://x.com/joshwoodward/status/2131074439009947711</link>
+      <description>作者：Josh Woodward
+账号：@joshwoodward
+简介：VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
+
+Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music. https://t.co/8kdSgSrBxB</description>
+      <pubDate>Thu, 10 Dec 2026 17:11:54 +0000</pubDate>
+      <guid isPermaLink="false">2131074439009947711</guid>
+    </item>
+    <item>
+      <title>@pangram https://t.co/YhkkFbIv6J</title>
+      <link>https://x.com/swyx/status/2131065225428529346</link>
+      <description>作者：Swyx
+账号：@swyx
+简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
+
+affiliations:
+- @smol_ai
+- @cognition
+- @temporalio
+- @aidotengineer
+- @latentspacepod
+
+@pangram https://t.co/YhkkFbIv6J</description>
+      <pubDate>Thu, 10 Dec 2026 16:35:17 +0000</pubDate>
+      <guid isPermaLink="false">2131065225428529346</guid>
+    </item>
+    <item>
+      <title>Glasses are out! https://t.co/JlGwGWrpPJ</title>
+      <link>https://x.com/joshwoodward/status/2131063669878616302</link>
+      <description>作者：Josh Woodward
+账号：@joshwoodward
+简介：VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
+
+Glasses are out! https://t.co/JlGwGWrpPJ</description>
+      <pubDate>Thu, 10 Dec 2026 16:29:06 +0000</pubDate>
+      <guid isPermaLink="false">2131063669878616302</guid>
+    </item>
+    <item>
+      <title>proud that @every is a small early investor   Nicole is killing it!! https://t.co/ESSM5AgYqc</title>
+      <link>https://x.com/danshipper/status/2131059703350210770</link>
+      <description>作者：Dan Shipper
+账号：@danshipper
+简介：ceo @every | the only subscription you need to stay at the edge of AI
+
+proud that @every is a small early investor 
+
+Nicole is killing it!! https://t.co/ESSM5AgYqc</description>
+      <pubDate>Thu, 10 Dec 2026 16:13:21 +0000</pubDate>
+      <guid isPermaLink="false">2131059703350210770</guid>
+    </item>
+    <item>
+      <title>We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”</title>
+      <link>https://x.com/rauchg/status/2131026567585521758</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”</description>
+      <pubDate>Thu, 10 Dec 2026 14:01:40 +0000</pubDate>
+      <guid isPermaLink="false">2131026567585521758</guid>
+    </item>
+    <item>
+      <title>Whatever you want to call these roles, keeping up with the pace of change in AI is insanely hard which is why there’s substantial arbitrage in being able to bridge the frontier of AI with the the real work inside companies.  Implementing AI in enterprises is often hard enough due to the technical an...</title>
+      <link>https://x.com/levie/status/2130921538115469704</link>
+      <description>作者：Aaron Levie
+账号：@levie
+简介：ceo @box - your business lives in content. unleash it with AI
+
+Whatever you want to call these roles, keeping up with the pace of change in AI is insanely hard which is why there’s substantial arbitrage in being able to bridge the frontier of AI with the the real work inside companies.
+
+Implementing AI in enterprises is often hard enough due to the technical and process change required, but the pace of change multiplies the complexity. Almost weekly there’s a new harness best practice, a new model, a new category of capability that’s been unlocked, a new security paradigm, an entirely new way to orchestrate agents, and so on. Some of the advancements build on prior ideas, other times new systems obliterate the old ones. Keeping track is which alone is insanely hard.
+
+This is why there’s a ton of opportunity in the diffusion of AI. Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes to modernize in a way to use the tech. 
+
+So many opportunities in very vertical and segment across:
+
+1. AI and FDE roles inside companies to help them transform 
+
+2. Deployment cos that help bring the best practices into companies 
+
+3. Applied AI companies that deliver end-to-end solutions vs. horizontal building blocks 
+
+4. Services firms that are agent-native that just deliver the full outcome to the customer so they don’t even worry about it</description>
+      <pubDate>Thu, 10 Dec 2026 07:04:19 +0000</pubDate>
+      <guid isPermaLink="false">2130921538115469704</guid>
     </item>
   </channel>
 </rss>
