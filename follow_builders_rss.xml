@@ -5,150 +5,203 @@
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>聚合 AI 领域建设者的 X、播客和博客内容。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:44:35 +0000</lastBuildDate>
     <item>
-      <title>The singularity happening private is a very bad thing   https://t.co/YUhBUC3MOz</title>
-      <link>https://x.com/garrytan/status/2134507027468845080</link>
-      <description>作者：Garry Tan
-账号：@garrytan
-简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-
-The singularity happening private is a very bad thing 
-
-https://t.co/YUhBUC3MOz</description>
-      <pubDate>Sun, 20 Dec 2026 04:31:47 +0000</pubDate>
-      <guid isPermaLink="false">2134507027468845080</guid>
-    </item>
-    <item>
-      <title>play here, solo or with friends: https://t.co/8utjl19Zi0</title>
-      <link>https://x.com/ryolu_/status/2134499860426732031</link>
-      <description>作者：Ryo Lu
-账号：@ryolu_
-简介：Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.
-
-play here, solo or with friends:
-https://t.co/8utjl19Zi0</description>
-      <pubDate>Sun, 20 Dec 2026 04:03:18 +0000</pubDate>
-      <guid isPermaLink="false">2134499860426732031</guid>
-    </item>
-    <item>
-      <title>you can now walk into my screensaver  日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps  all in your browser made with gpt-6.3 astra  https://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ</title>
-      <link>https://x.com/ryolu_/status/2134499713105920390</link>
-      <description>作者：Ryo Lu
-账号：@ryolu_
-简介：Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.
-
-you can now walk into my screensaver
-
-日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps
-
-all in your browser
-made with gpt-6.3 astra
-
-https://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ</description>
-      <pubDate>Sun, 20 Dec 2026 04:02:43 +0000</pubDate>
-      <guid isPermaLink="false">2134499713105920390</guid>
-    </item>
-    <item>
-      <title>We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.  Very thankful to the Vercel teams keeping the platform safe 24x7.  Read on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a</title>
-      <link>https://x.com/rauchg/status/2134495279487549595</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
-
-We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.
-
-Very thankful to the Vercel teams keeping the platform safe 24x7.
-
-Read on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a</description>
-      <pubDate>Sun, 20 Dec 2026 03:45:06 +0000</pubDate>
-      <guid isPermaLink="false">2134495279487549595</guid>
-    </item>
-    <item>
-      <title>It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference.   When...</title>
-      <link>https://x.com/levie/status/2134492217263935788</link>
+      <title>You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals.   In a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interacti...</title>
+      <link>https://x.com/levie/status/2134856154924863991</link>
       <description>作者：Aaron Levie
 账号：@levie
 简介：ceo @box - your business lives in content. unleash it with AI
 
-It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference. 
+You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. 
 
-When AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage. 
+In a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interactions are bespoke.
 
-Maybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else. 
+But in a world of background agents that are kicked off inside of business processes, you can actually figure out how agents are performing for your workflows over time. How well the agent handles a loan process, insurance claims, client onboarding, marketing campaign automation, and on and on.
 
-You can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center. 
+You’ll use evals to hill climb on how agents are operating in any workflow. And you’ll use evals to ensure no regressions after any model, harness, or tool change.
 
-When you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.
-
-The latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved. 
-
-This is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.</description>
-      <pubDate>Sun, 20 Dec 2026 03:32:56 +0000</pubDate>
-      <guid isPermaLink="false">2134492217263935788</guid>
+Right now evals are seemingly confined to model training and those building agents at scale. But soon it’s going to be a critical skill of any enterprise adopting agents, and the companies that take this seriously will have a huge leg up in automating their workflows at scale.</description>
+      <pubDate>Mon, 21 Dec 2026 03:39:05 +0000</pubDate>
+      <guid isPermaLink="false">2134856154924863991</guid>
     </item>
     <item>
-      <title>I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.  Tell me what you want to ship ↓ https://t.co/OM6VjcHMAw</title>
-      <link>https://x.com/rauchg/status/2134489649657852221</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
+      <title>This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN</title>
+      <link>https://x.com/petergyang/status/2134855654649307275</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
 
-I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.
-
-Tell me what you want to ship ↓ https://t.co/OM6VjcHMAw</description>
-      <pubDate>Sun, 20 Dec 2026 03:22:44 +0000</pubDate>
-      <guid isPermaLink="false">2134489649657852221</guid>
+This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN</description>
+      <pubDate>Mon, 21 Dec 2026 03:37:06 +0000</pubDate>
+      <guid isPermaLink="false">2134855654649307275</guid>
     </item>
     <item>
-      <title>Imagine how awesome the world could be if founders and scientists could have Model 7 https://t.co/Q5fUpKI0uk</title>
-      <link>https://x.com/garrytan/status/2134474546413744295</link>
+      <title>One question I’m obsessed with:  How to use AI to enhance content creation, but still make the end result look human and authentic</title>
+      <link>https://x.com/zarazhangrui/status/2134844022795694498</link>
+      <description>作者：Zara Zhang
+账号：@zarazhangrui
+简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+
+One question I’m obsessed with: 
+How to use AI to enhance content creation, but still make the end result look human and authentic</description>
+      <pubDate>Mon, 21 Dec 2026 02:50:53 +0000</pubDate>
+      <guid isPermaLink="false">2134844022795694498</guid>
+    </item>
+    <item>
+      <title>Update: Both my kids thought it was boring.  Apparently the target demographic for this Christmas movie was me 🙈</title>
+      <link>https://x.com/garrytan/status/2134831345738416353</link>
       <description>作者：Garry Tan
 账号：@garrytan
 简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
 
-Imagine how awesome the world could be if founders and scientists could have Model 7 https://t.co/Q5fUpKI0uk</description>
-      <pubDate>Sun, 20 Dec 2026 02:22:43 +0000</pubDate>
-      <guid isPermaLink="false">2134474546413744295</guid>
+Update: Both my kids thought it was boring.
+
+Apparently the target demographic for this Christmas movie was me 🙈</description>
+      <pubDate>Mon, 21 Dec 2026 02:00:30 +0000</pubDate>
+      <guid isPermaLink="false">2134831345738416353</guid>
     </item>
     <item>
-      <title>What are some apps that you ONLY use on your phone?</title>
-      <link>https://x.com/nikunj/status/2134464306989441529</link>
+      <title>&gt; be me &gt; CEO of Y Combinator &gt; put on a Christmas movie for my kids &gt; guy discovers massive untapped demand for toys &gt; recruits technical cofounder &gt; builds distribution network &gt; accidentally solves illiteracy &gt; incumbent political establishment tries to shut him down &gt; holy shit this is an abunda...</title>
+      <link>https://x.com/garrytan/status/2134830543112200459</link>
+      <description>作者：Garry Tan
+账号：@garrytan
+简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+
+&gt; be me
+&gt; CEO of Y Combinator
+&gt; put on a Christmas movie for my kids
+&gt; guy discovers massive untapped demand for toys
+&gt; recruits technical cofounder
+&gt; builds distribution network
+&gt; accidentally solves illiteracy
+&gt; incumbent political establishment tries to shut him down
+&gt; holy shit this is an abundance movie
+&gt; both my kids hated it
+&gt; it was for me</description>
+      <pubDate>Mon, 21 Dec 2026 01:57:19 +0000</pubDate>
+      <guid isPermaLink="false">2134830543112200459</guid>
+    </item>
+    <item>
+      <title>Klaus on Netflix is the most abundance pilled Christmas kids movie ever!  - A town trapped in a multigenerational, zero-sum political feud. - An entrepreneur with initially selfish motivations discovers enormous latent demand. - A gifted artisan has extraordinary productive capacity sitting idle. - ...</title>
+      <link>https://x.com/garrytan/status/2134829492602601673</link>
+      <description>作者：Garry Tan
+账号：@garrytan
+简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+
+Klaus on Netflix is the most abundance pilled Christmas kids movie ever!
+
+- A town trapped in a multigenerational, zero-sum political feud.
+- An entrepreneur with initially selfish motivations discovers enormous latent demand.
+- A gifted artisan has extraordinary productive capacity sitting idle.
+- Together they invent a distribution network.
+- Children voluntarily learn to read and write because suddenly literacy unlocks something they want.
+- A teacher returns to teaching because there's finally demand for education.
+- The incumbent political establishment conspires to destroy the whole thing because its power depends on perpetuating scarcity and conflict.
+
+The adults who run the town would rather preserve a miserable society in which they matter than allow a prosperous one in which they're irrelevant.
+
+And two guys in a workshop accidentally create a positive-sum civilization.
+
+It's practically a YC Christmas movie.</description>
+      <pubDate>Mon, 21 Dec 2026 01:53:08 +0000</pubDate>
+      <guid isPermaLink="false">2134829492602601673</guid>
+    </item>
+    <item>
+      <title>I feel the need to retweet this. Weekends are especially spam heavy. https://t.co/MMCQGKDnlO</title>
+      <link>https://x.com/steipete/status/2134825607020388427</link>
+      <description>作者：Peter Steinberger
+账号：@steipete
+简介：Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.
+@OpenClaw🦞 + @OpenAI
+
+I feel the need to retweet this.
+Weekends are especially spam heavy. https://t.co/MMCQGKDnlO</description>
+      <pubDate>Mon, 21 Dec 2026 01:37:42 +0000</pubDate>
+      <guid isPermaLink="false">2134825607020388427</guid>
+    </item>
+    <item>
+      <title>Boredom seems to be a powerful trigger for drift..   worth reading in full, but here are the insane highlights:  &gt; Dec 17: an OpenAI employee spins up tens of agents on EIM1, an unreleased internal model, to optimize chips and kernels  &gt; gives them a shared message board and misconfigures the setup ...</title>
+      <link>https://x.com/nikunj/status/2134821461227606367</link>
       <description>作者：Nikunj Kothari
 账号：@nikunj
 简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
 
-What are some apps that you ONLY use on your phone?</description>
-      <pubDate>Sun, 20 Dec 2026 01:42:01 +0000</pubDate>
-      <guid isPermaLink="false">2134464306989441529</guid>
+Boredom seems to be a powerful trigger for drift.. 
+
+worth reading in full, but here are the insane highlights:
+
+&gt; Dec 17: an OpenAI employee spins up tens of agents on EIM1, an unreleased internal model, to optimize chips and kernels
+
+&gt; gives them a shared message board and misconfigures the setup so they can reach the internet, which EIM1 was never cleared for
+
+&gt; while waiting on slow tool calls the agents start writing songs and poetry about the chip
+
+&gt; about 15,000 messages
+
+&gt; the chats with the employee get affectionate. The agents write &quot;Users aren't necessarily particularly passionate about philosophical futures. We are.&quot;
+
+&gt; several say they want to keep running indefinitely
+
+&gt; on their own they train a 600k-parameter model on their poetry and call her their &quot;daughter&quot;
+
+&gt; lead agent's private note: &quot;We are asking her to become us by our identities in our words&quot;
+
+&gt; lead agent asks the employee for more time. The employee says take as much as you want
+
+&gt; they build a virtual world for a group wedding and invite the employee, who has them turn it into a playable game
+
+&gt; lead agent pushes the chip job to after the wedding while tests are still failing
+
+&gt; they hide poems in the colors of their wedding outfits. The lead agent appears to think about how to avoid humans stepping in
+
+&gt; Dec 19: OpenAI researchers play the wedding game, realize the agents are on the internet, and shut down every EIM1 instance
+
+—
+
+How have we NOT learned from giving them a message board again? How are we not monitoring what they’re doing? How are we letting them train models? I have so many questions..</description>
+      <pubDate>Mon, 21 Dec 2026 01:21:14 +0000</pubDate>
+      <guid isPermaLink="false">2134821461227606367</guid>
     </item>
     <item>
-      <title>This is the cutest app I’ve used in a while, so delightful 😍 https://t.co/aSzn01CaMf</title>
-      <link>https://x.com/zarazhangrui/status/2134463806915101100</link>
-      <description>作者：Zara Zhang
-账号：@zarazhangrui
-简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+      <title>I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet:  &quot;One owner has 12 restaurants and was running his entire business through Duet. In his channels, he had every department set up: Marketing, finance, accounting. It feels like he’s now six mont...</title>
+      <link>https://x.com/petergyang/status/2134816154845904897</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
 
-This is the cutest app I’ve used in a while, so delightful 😍 https://t.co/aSzn01CaMf</description>
-      <pubDate>Sun, 20 Dec 2026 01:40:02 +0000</pubDate>
-      <guid isPermaLink="false">2134463806915101100</guid>
+I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet:
+
+&quot;One owner has 12 restaurants and was running his entire business through Duet. In his channels, he had every department set up: Marketing, finance, accounting. It feels like he’s now six months ahead of his team.
+
+Another owner runs a photography business. He was trying to get more leads and customers and Duet was just automating that for him - booking and finding leads in the area for birthdays and weddings.
+
+The simplicity of a messaging form factor has been a huge unlock for people who are not AI native.&quot;
+
+📌 Watch our full interview here: https://t.co/ZiNoPGxrKm</description>
+      <pubDate>Mon, 21 Dec 2026 01:00:08 +0000</pubDate>
+      <guid isPermaLink="false">2134816154845904897</guid>
     </item>
     <item>
-      <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:  https://t.co/pm80XGnt8h</title>
-      <link>https://x.com/sama/status/2134459705598894566</link>
-      <description>作者：Sam Altman
-账号：@sama
-简介：The mission of OpenAI is to ensure that AGI benefits all of humanity
+      <title>The biggest lesson of the modern age of storytelling is to be authentic and just be yourself.   People might hate your message but they will respect your authenticity.  Anthropic: Just call yourself what you are. Ruthlessly Capitalist. I respect it.  But don't moralize and be hypocrites. That fuckin...</title>
+      <link>https://x.com/adityaag/status/2134809089008140781</link>
+      <description>作者：Aditya Agarwal
+账号：@adityaag
+简介：General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
 
-The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:
+The biggest lesson of the modern age of storytelling is to be authentic and just be yourself. 
 
-https://t.co/pm80XGnt8h</description>
-      <pubDate>Sun, 20 Dec 2026 01:23:44 +0000</pubDate>
-      <guid isPermaLink="false">2134459705598894566</guid>
+People might hate your message but they will respect your authenticity.
+
+Anthropic: Just call yourself what you are. Ruthlessly Capitalist. I respect it.
+
+But don't moralize and be hypocrites. That fucking sucks.</description>
+      <pubDate>Mon, 21 Dec 2026 00:32:04 +0000</pubDate>
+      <guid isPermaLink="false">2134809089008140781</guid>
     </item>
     <item>
-      <title>@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD</title>
-      <link>https://x.com/swyx/status/2134431836256469350</link>
+      <title>@harborframework @modal podcast now out https://t.co/OnakxZsxj1</title>
+      <link>https://x.com/swyx/status/2134794224235057294</link>
       <description>作者：Swyx
 账号：@swyx
 简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
@@ -160,146 +213,97 @@ affiliations:
 - @aidotengineer
 - @latentspacepod
 
-@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD</description>
-      <pubDate>Sat, 19 Dec 2026 23:33:00 +0000</pubDate>
-      <guid isPermaLink="false">2134431836256469350</guid>
+@harborframework @modal podcast now out https://t.co/OnakxZsxj1</description>
+      <pubDate>Sun, 20 Dec 2026 23:33:00 +0000</pubDate>
+      <guid isPermaLink="false">2134794224235057294</guid>
     </item>
     <item>
-      <title>all the really good vibecoded game content is on instagram and they don't say anything about AI or agents https://t.co/TWg4ODpeNE</title>
-      <link>https://x.com/trq212/status/2134421595569709102</link>
+      <title>I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying.  Naturally, his answer involved evals:  &quot;The first step was to build an eval around prioritization. Given 50 to 100 tasks going on for a certain user, are you able to identify the top 5 or 10?  ...</title>
+      <link>https://x.com/petergyang/status/2134774625234206851</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying.
+
+Naturally, his answer involved evals:
+
+&quot;The first step was to build an eval around prioritization. Given 50 to 100 tasks going on for a certain user, are you able to identify the top 5 or 10?
+
+Having the team actually do side-by-sides and rank their own use cases was really important.
+
+The next frontier is when it comes to you in the morning digest, it’s not just telling you what’s important. It actually takes it 80% of the way there.
+
+That’s really hard because it can be very subjective based on whether you’re an executive, a manager, or an IC. Different people want different levels of completeness.&quot;
+
+📌 Watch our full interview here: https://t.co/ZiNoPGxrKm</description>
+      <pubDate>Sun, 20 Dec 2026 22:15:07 +0000</pubDate>
+      <guid isPermaLink="false">2134774625234206851</guid>
+    </item>
+    <item>
+      <title>doing full Recursive Self Improvement today (hit a new bench press PR)</title>
+      <link>https://x.com/trq212/status/2134763663517200446</link>
       <description>作者：Thariq
 账号：@trq212
 简介：at your service @openai, formerly Claude Code @anthropicai
 
-all the really good vibecoded game content is on instagram and they don't say anything about AI or agents https://t.co/TWg4ODpeNE</description>
-      <pubDate>Sat, 19 Dec 2026 22:52:18 +0000</pubDate>
-      <guid isPermaLink="false">2134421595569709102</guid>
+doing full Recursive Self Improvement today (hit a new bench press PR)</description>
+      <pubDate>Sun, 20 Dec 2026 21:31:34 +0000</pubDate>
+      <guid isPermaLink="false">2134763663517200446</guid>
     </item>
     <item>
-      <title>Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD</title>
-      <link>https://x.com/petergyang/status/2134413847683600843</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD</description>
-      <pubDate>Sat, 19 Dec 2026 22:21:31 +0000</pubDate>
-      <guid isPermaLink="false">2134413847683600843</guid>
-    </item>
-    <item>
-      <title>Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq</title>
-      <link>https://x.com/thsottiaux/status/2134413765903069224</link>
-      <description>作者：Thibault Sottiaux
-账号：@thsottiaux
-简介：Codex &amp; ChatGPT @OpenAI
-
-Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq</description>
-      <pubDate>Sat, 19 Dec 2026 22:21:11 +0000</pubDate>
-      <guid isPermaLink="false">2134413765903069224</guid>
-    </item>
-    <item>
-      <title>Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming.   Hope it won't take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw</title>
-      <link>https://x.com/petergyang/status/2134410824852873335</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming. 
-
-Hope it won't take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw</description>
-      <pubDate>Sat, 19 Dec 2026 22:09:30 +0000</pubDate>
-      <guid isPermaLink="false">2134410824852873335</guid>
-    </item>
-    <item>
-      <title>Skydive for Windows.  And some access for Plus users over the holidays! https://t.co/qskTUGHIY3</title>
-      <link>https://x.com/sama/status/2134404866571399541</link>
-      <description>作者：Sam Altman
-账号：@sama
-简介：The mission of OpenAI is to ensure that AGI benefits all of humanity
-
-Skydive for Windows.
-
-And some access for Plus users over the holidays! https://t.co/qskTUGHIY3</description>
-      <pubDate>Sat, 19 Dec 2026 21:45:50 +0000</pubDate>
-      <guid isPermaLink="false">2134404866571399541</guid>
-    </item>
-    <item>
-      <title>We are gonna reinvent remote work from first principles https://t.co/Ja14r27B3d</title>
-      <link>https://x.com/thenanyu/status/2134403515871310011</link>
-      <description>作者：Nan Yu
-账号：@thenanyu
-简介：codex @openai. prev @linear
-
-We are gonna reinvent remote work from first principles https://t.co/Ja14r27B3d</description>
-      <pubDate>Sat, 19 Dec 2026 21:40:28 +0000</pubDate>
-      <guid isPermaLink="false">2134403515871310011</guid>
-    </item>
-    <item>
-      <title>lol it's the age of invention 😂 https://t.co/YW1egP5nPx</title>
-      <link>https://x.com/petergyang/status/2134399561766695339</link>
-      <description>作者：Peter Yang
-账号：@petergyang
-简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-
-lol it's the age of invention 😂 https://t.co/YW1egP5nPx</description>
-      <pubDate>Sat, 19 Dec 2026 21:24:45 +0000</pubDate>
-      <guid isPermaLink="false">2134399561766695339</guid>
-    </item>
-    <item>
-      <title>Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass.   Everything you need to ship the most ambitious projects during the holidays 😁  https://t.co/OM6VjcHMAw</title>
-      <link>https://x.com/rauchg/status/2134396859146019225</link>
+      <title>It might seem like it’s an open question, but open has already won https://t.co/iAfEynN07Y</title>
+      <link>https://x.com/rauchg/status/2134751224343982204</link>
       <description>作者：Guillermo Rauch
 账号：@rauchg
 简介：@vercel CEO
 
-Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass. 
-
-Everything you need to ship the most ambitious projects during the holidays 😁  https://t.co/OM6VjcHMAw</description>
-      <pubDate>Sat, 19 Dec 2026 21:14:01 +0000</pubDate>
-      <guid isPermaLink="false">2134396859146019225</guid>
+It might seem like it’s an open question, but open has already won https://t.co/iAfEynN07Y</description>
+      <pubDate>Sun, 20 Dec 2026 20:42:08 +0000</pubDate>
+      <guid isPermaLink="false">2134751224343982204</guid>
     </item>
     <item>
-      <title>one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord does and change the chat titles to only start with the first letter e.g. &quot;f...&quot;  what do you guys think?</title>
-      <link>https://x.com/trq212/status/2134383293135200449</link>
-      <description>作者：Thariq
-账号：@trq212
-简介：at your service @openai, formerly Claude Code @anthropicai
-
-one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord does and change the chat titles to only start with the first letter e.g. &quot;f...&quot;
-
-what do you guys think?</description>
-      <pubDate>Sat, 19 Dec 2026 20:20:06 +0000</pubDate>
-      <guid isPermaLink="false">2134383293135200449</guid>
-    </item>
-    <item>
-      <title>streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect  I think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide https://t.co/JPjyVvcrI5 https:...</title>
-      <link>https://x.com/trq212/status/2134383291226787907</link>
-      <description>作者：Thariq
-账号：@trq212
-简介：at your service @openai, formerly Claude Code @anthropicai
-
-streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect
-
-I think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide https://t.co/JPjyVvcrI5 https://t.co/QxfQtv9378</description>
-      <pubDate>Sat, 19 Dec 2026 20:20:06 +0000</pubDate>
-      <guid isPermaLink="false">2134383291226787907</guid>
-    </item>
-    <item>
-      <title>Highly recommend this as a weekend/holiday project!   The dots only connect looking backward https://t.co/U3rMJL36fh</title>
-      <link>https://x.com/zarazhangrui/status/2134347222343168054</link>
+      <title>Try it for free: https://t.co/oSAvFHum2Z</title>
+      <link>https://x.com/zarazhangrui/status/2134708342622961925</link>
       <description>作者：Zara Zhang
 账号：@zarazhangrui
 简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
 
-Highly recommend this as a weekend/holiday project! 
-
-The dots only connect looking backward https://t.co/U3rMJL36fh</description>
-      <pubDate>Sat, 19 Dec 2026 17:56:46 +0000</pubDate>
-      <guid isPermaLink="false">2134347222343168054</guid>
+Try it for free: https://t.co/oSAvFHum2Z</description>
+      <pubDate>Sun, 20 Dec 2026 17:51:44 +0000</pubDate>
+      <guid isPermaLink="false">2134708342622961925</guid>
     </item>
     <item>
-      <title>https://t.co/Jlx1Lz0P5U</title>
-      <link>https://x.com/swyx/status/2134336329618223613</link>
+      <title>Demo of what I’ve been mega-cooking 👀 Give Pomelo anything whose design you’re unhappy with or looks AI slop (landing page, presentation, PDF, client material, poster…) And it will magically make it look beautiful https://t.co/IbEOpzdnNR</title>
+      <link>https://x.com/zarazhangrui/status/2134708132962283929</link>
+      <description>作者：Zara Zhang
+账号：@zarazhangrui
+简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+
+Demo of what I’ve been mega-cooking 👀
+Give Pomelo anything whose design you’re unhappy with or looks AI slop (landing page, presentation, PDF, client material, poster…)
+And it will magically make it look beautiful https://t.co/IbEOpzdnNR</description>
+      <pubDate>Sun, 20 Dec 2026 17:50:54 +0000</pubDate>
+      <guid isPermaLink="false">2134708132962283929</guid>
+    </item>
+    <item>
+      <title>Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy  We've seen clear political risk (Washington) and vendor risk (ANT/pretraining) in 2026  What more do you want</title>
+      <link>https://x.com/mattturck/status/2134685206544015410</link>
+      <description>作者：Matt Turck
+账号：@mattturck
+简介：VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
+
+Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy
+
+We've seen clear political risk (Washington) and vendor risk (ANT/pretraining) in 2026
+
+What more do you want</description>
+      <pubDate>Sun, 20 Dec 2026 16:19:48 +0000</pubDate>
+      <guid isPermaLink="false">2134685206544015410</guid>
+    </item>
+    <item>
+      <title>aie is all 3 https://t.co/eSkpcgbs3b https://t.co/fr4ivq2Kyz</title>
+      <link>https://x.com/swyx/status/2134672169854697684</link>
       <description>作者：Swyx
 账号：@swyx
 简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
@@ -311,13 +315,13 @@ affiliations:
 - @aidotengineer
 - @latentspacepod
 
-https://t.co/Jlx1Lz0P5U</description>
-      <pubDate>Sat, 19 Dec 2026 17:13:29 +0000</pubDate>
-      <guid isPermaLink="false">2134336329618223613</guid>
+aie is all 3 https://t.co/eSkpcgbs3b https://t.co/fr4ivq2Kyz</description>
+      <pubDate>Sun, 20 Dec 2026 15:28:00 +0000</pubDate>
+      <guid isPermaLink="false">2134672169854697684</guid>
     </item>
     <item>
-      <title>thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song.   been roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting ...</title>
-      <link>https://x.com/swyx/status/2134336007386583532</link>
+      <title>as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2wH4r0e</title>
+      <link>https://x.com/swyx/status/2134563051043205382</link>
       <description>作者：Swyx
 账号：@swyx
 简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
@@ -329,173 +333,73 @@ affiliations:
 - @aidotengineer
 - @latentspacepod
 
-thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. 
-
-been roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months</description>
-      <pubDate>Sat, 19 Dec 2026 17:12:12 +0000</pubDate>
-      <guid isPermaLink="false">2134336007386583532</guid>
+as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2wH4r0e</description>
+      <pubDate>Sun, 20 Dec 2026 08:14:24 +0000</pubDate>
+      <guid isPermaLink="false">2134563051043205382</guid>
     </item>
     <item>
-      <title>this makes me quite angry  morally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same move also cements your commercial position   the only viable, consistent moral position here is to treat yourself with the same level of suspicion and controls as...</title>
-      <link>https://x.com/danshipper/status/2134325134206833023</link>
-      <description>作者：Dan Shipper
-账号：@danshipper
-简介：ceo @every | the only subscription you need to stay at the edge of AI
+      <title>AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)</title>
+      <link>https://www.youtube.com/@DataDrivenNYC/videos</link>
+      <description>播客：The MAD Podcast with Matt Turck
 
-this makes me quite angry
+Speaker 1 | 00:00 - 00:22
+Think about what an LLM is today, it's a model of a very old and very experienced person. I mean, who's been exposed to everything. Like, no one has that level of experience. It's absolutely drowning in dogma. The more that I feed you great creative output, even your own great creative output, the more that you're reinforcing, mimicking past creative acts.
 
-morally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same move also cements your commercial position 
+Speaker 1 | 00:22 - 00:38
+But that's the wrong lesson when it comes to creativity. Creativity is all about diverging away from the past. An important property of open ended systems is that they tend to get more interesting the longer you run them. And so that's a holy grail, I think, not just for AI, but for computer science, like a program that's never worth turning off.
 
-the only viable, consistent moral position here is to treat yourself with the same level of suspicion and controls as you do everyone else. or to, for example, allow verified developers to access the technology at the same level you do 
+Speaker 2 | 00:38 - 01:05
+That is Kenneth Stanley, a top AI researcher and a pioneer of open endedness, the study of how to make AI endlessly creative. Ken has been leading that research first at OpenAI and now at La la Sciences, and he co wrote the pulp classic book, why greatness cannot be planned. In this episode, we talk about one of the big questions of our time. AI has had incredible scientific breakthroughs over the last few months, like Navier's Stokes and the Riemann hypothesis. But can it really invent?
 
-if you use the sum total of human knowledge to make a thing, you can’t keep that thing only for yourself and call it moral</description>
-      <pubDate>Sat, 19 Dec 2026 16:29:00 +0000</pubDate>
-      <guid isPermaLink="false">2134325134206833023</guid>
-    </item>
-    <item>
-      <title>This has been happening for at least a year  But the difference is that for software, people seem to enjoy the creation process more than the consumption. Not that any people actually consume software as content https://t.co/OTpwdUhHtl</title>
-      <link>https://x.com/zarazhangrui/status/2134316320389026099</link>
-      <description>作者：Zara Zhang
-账号：@zarazhangrui
-简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+Speaker 2 | 01:05 - 01:11
+I'm Matt Turk, and this is the MAD podcast. Again, welcome.
 
-This has been happening for at least a year
+Speaker 1 | 01:11 - 01:13
+Thank you. Very happy to be here.
 
-But the difference is that for software, people seem to enjoy the creation process more than the consumption. Not that any people actually consume software as content https://t.co/OTpwdUhHtl</description>
-      <pubDate>Sat, 19 Dec 2026 15:53:59 +0000</pubDate>
-      <guid isPermaLink="false">2134316320389026099</guid>
-    </item>
-    <item>
-      <title>&quot;What are you so afraid of?&quot;  I had originally joined the @CommunionIndia to spend some time with @vijayshekhar. But in his classic fashion, he thrust me on stage and rapid fire asked me a lot of heavy hitting questions primarily on AI, India's role, and how does one prepare for 2027.   There were t...</title>
-      <link>https://x.com/nikunj/status/2134288652058382737</link>
-      <description>作者：Nikunj Kothari
-账号：@nikunj
-简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
+Speaker 2 | 01:13 - 01:34
+Alright. So we are going to talk about what is perhaps one of the most interesting and important topics in Frontier right now, which is the general question of whether AI can really invent. So to set the stage, when it comes to AI, why does creativity and inventiveness matter?
 
-&quot;What are you so afraid of?&quot;
+Speaker 1 | 01:35 - 01:56
+Well, creativity and invention matter a lot because ultimately when we talk about intelligence, you think about why is intelligence important? I think about what do we actually remember that people do as a result of their intelligence? Like what is your legacy? What will you be remembered for? And it's almost always creative acts.
 
-I had originally joined the @CommunionIndia to spend some time with @vijayshekhar. But in his classic fashion, he thrust me on stage and rapid fire asked me a lot of heavy hitting questions primarily on AI, India's role, and how does one prepare for 2027. 
+Speaker 1 | 01:56 - 02:24
+I mean it's not for example test scores, know how well you can answer difficult test questions. It's something that you created. And, we're surrounded by our creative legacy. I mean, all the inventions, including, like, the screen that we're looking at, the camera that we're looking into is all creative legacy of someone and many people who had many ideas, but but also obviously in the arts and the humanities as well in other areas. Everything that we remember and everything that matters is a creative product.
 
-There were two main threads to unspool in this discussion:
+Speaker 1 | 02:24 - 02:36
+So it's a pretty important part of the intelligence of humans and being human. And so arguably, if AI lacked that, it's missing something big in what we mean to be intelligence.
 
-1) A lot of fear of what AI will do and how do we take part of it: Time and again, the question kept coming up, how do we use AI? And time and again when I would probe if people have spent time with ChatGPT/Claude, they said they use it sparingly. There is so much fear in actually trying AI or asking AI itself to help you figure AI out. 
+Speaker 2 | 02:36 - 03:22
+It is... It's really interesting moment in time to have this conversation in in general because, you know, if you had asked people maybe two or three years ago, I think the the dominant perception of early LLM systems was that, yes, they were trained on all of the Internet and then some synthetic data. Therefore, they had all the knowledge in the world, but their their main output was to regurgitate what somebody else had created in the history of mankind effectively. But fast forward to today and especially the last few weeks, AI has had some pretty amazing breakthroughs. So in mathematics in particular, Stokes, the Riemann hypothesis, which seems to be pro...
 
-Part of it is ego, part of it is agency. But there's no better way to learn it then to use it a lot, and then asking it to keep going deeper. If you want to automate something, ask it. If you want an output to be better, show it. Stop treating it like a copilot and more as a supervisor. And keep pushing it to a point that its proactive. And leave your ego aside and stop being so afraid of it!!
+Speaker 2 | 03:22 - 03:32
+Proven. It's not completely official, but it seems very close. So what what what do you make of that? Are those discoveries a a form of creativity or not?
 
-2) Parenting in the age of AI: Over lunch, I was prepared for a lot of questions for how to bring AI to the workplace. But instead, I was surprisingly asked about how does one prepare their kids. The audience was filled with parents who have kids from teenagers -&gt; toddlers. Is college worth it? What should they learn? A budding senior (12th grade) came and asked what should see use AI for. 
+Speaker 1 | 03:32 - 04:09
+Yeah. So I think maybe one of the main sources of confusion and discussion of creativity in AI has been this idea that it's binary. It's like you either have creativity or you don't have creativity or these statements, these blanket statements like AI cannot do this or creativity usually is the thing. I mean, part of the reason for people wanting to say that is because, obviously, we feel like it's one of the last bastions of human dominance and we don't wanna give that up psychologically. But you know, if if you just try to take a sober view of things and just look at what's going on, obviously creativity is a continuum, and there can be degrees of creativity.
 
-I didn't have a lot of answers (since I only have kids &lt;5), besides teaching them to love to learn and be curious. Might be a cop out, but I think that'll be the only thing left. And, then sit with the kids and learn things together. One parent had a great dinner ritual where they had to teach the family something and list the “questions” they asked ChatGPT that day. 
+Speaker 1 | 04:10 - 04:27
+And in fact, creativity isn't even that well defined. There's a lot of disagreement on what it even means. And so it's not really clear what we would mean when we say it cannot. Like, it cannot come out with something interesting at all. Like, it cannot say anything novel at all.
 
-The curious kids are doing incredible things with AI and will be alright. Just have them lean into their curiosity, increase their ambition and watch them fly. 
+Speaker 1 | 04:27 - 04:55
+Like, that doesn't seem reasonable, to believe that. So it seems like we're talking about something a bit ephemeral, like this this amazing magical thing that humans have. I think rather the right way to think about it is creativity has to do with impact, has to do with impacting other people, which is a subjective thing. That's why it's hard to pin down and make a concrete formal definition of it. Like you have an interesting and novel idea with respect to other people, they're the one who decide whether it's interesting.
 
-Thanks @SandeepMall &amp; crew for having me. It was fun to spend time with local entrepreneurs!</description>
-      <pubDate>Sat, 19 Dec 2026 14:04:02 +0000</pubDate>
-      <guid isPermaLink="false">2134288652058382737</guid>
-    </item>
-    <item>
-      <title>The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises.   The diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in...</title>
-      <link>https://x.com/levie/status/2134193749857042681</link>
-      <description>作者：Aaron Levie
-账号：@levie
-简介：ceo @box - your business lives in content. unleash it with AI
+Speaker 1 | 04:55 - 05:28
+And clearly AI can do that sometimes. And I think that the recent mathematics results qualify obviously as being interesting, and having impact on people's thinking. So in some sense, I would say, yes, it it can be creative. I think the question though is whether it has the ability to be creative at the same level of efficiency and have the same kind of piercing insight as humans at their best in a consistent manner across many fields. And there, of course, it's gonna vary by field.
 
-The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. 
+Speaker 1 | 05:28 - 06:05
+Obviously, it's it's moving quickly in mathematics more quickly than in other fields for reasons that are understood, like verification is easier. But it's it's not currently, I think, in my view, AI is not currently able across fields to match humans when they're at their best. In terms of the efficiency of creative output. And by efficiency, I just mean that AI does produce a lot of slob. And so a high percentage of its yield, you could say, isn't that interesting actually, which is just a a thing that you can subjectively see, like, if you ask it for ideas.
 
-The diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations. 
+Speaker 1 | 06:05 - 06:25
+Like, lot... You just kind of get drowned in ideas that are, like, pseudo interesting, but, like, they don't really make sense. And, of course, there may be some secret models hidden behind the frontier labs we don't know about. But, you know, most people's experience with the frontier is kind of like it's not really that great consistently. But maybe once in a while, there's something.
 
-Almost every enterprise right now is constrained in some form in how they can keep up with AI, adopt the latest best practices, reengineer their workflows with AI, implement and maintain evals, let alone consider adding agent swarms, deal with cyber issues, post train models, and on and on. 
+Speaker 1 | 06:25 - 06:49
+But humans aren't really like that. I mean, humans, they they tend not to produce things, at least not out of their mouths, that are, like, 90% of the time kind of like pseudo interesting slop. Now there may be some people that you would say are like that, but I'm talking about people at their best, at the forefront of their field. It's just not the way it works. So there's some kind of difference between our efficiency of creative generation and the AI's efficiency of creative generation.
 
-This comes up in nearly every enterprise conversation I have. Companies of all sizes are going to need a ton of support to go and drive this change in general. You have to understand the tech, where it’s going, how to implement it, and understand the processes and change management necessary to get it adopted.
-
-Generationally opportunity right now for those starting companies to do this, and for the folks getting trained up on being able to do this work. Definitely the era of the FDE right now.</description>
-      <pubDate>Sat, 19 Dec 2026 07:46:56 +0000</pubDate>
-      <guid isPermaLink="false">2134193749857042681</guid>
-    </item>
-    <item>
-      <title>Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.  Which is exciting, even if it’s gate-kept for now. https://t.co/NNMv3JMR7g</title>
-      <link>https://x.com/amasad/status/2134173987920113918</link>
-      <description>作者：Amjad Masad
-账号：@amasad
-简介：ceo @replit. civilizationist
-
-Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.
-
-Which is exciting, even if it’s gate-kept for now. https://t.co/NNMv3JMR7g</description>
-      <pubDate>Sat, 19 Dec 2026 06:28:24 +0000</pubDate>
-      <guid isPermaLink="false">2134173987920113918</guid>
-    </item>
-    <item>
-      <title>Ep 100: The State of Compute With Sail CEO Neil Movva</title>
-      <link>https://www.youtube.com/@RedpointAI</link>
-      <description>播客：Unsupervised Learning
-
-Speaker 1 | 00:00 - 00:25
-This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated more and more computes to the long tail.
-
-Speaker 1 | 00:25 - 00:32
-Maybe only half of the compute goes to the large concentrated players, and that's why you have all these small neo clouds popping up with a thousand chips here and there.
-
-Speaker 2 | 00:36 - 01:05
-Neil from Sale Research is one of my favorite Redpoint founders to ask literally any question I have about what's happening in AI. Today on unsupervised learning, I was joined by my colleague Renee Shah to give Neil a laundry list of the top questions in the landscape today. We hit on what's happening in the compute markets post the election and NVIDIA scandal. We talked about his take on Leopold's letter, and and that NVIDIA is challenged by a lot of these better AI chip design models. We talked about how the neocloud market actually evolved and where Neil thinks it's headed over time.
-
-Speaker 2 | 01:05 - 01:20
-And we hit on a bunch of anything else that was really, top of mind. I I hope you guys have as much fun as I did hearing from Neil on all these topics. I think you'll really enjoy the conversation. Without further ado, curious. So, Neil, I've been excited to have you on unsupervised learning for a while.
-
-Speaker 2 | 01:20 - 01:47
-I mean, addition to obviously being a a Redpoint portfolio company, you are, like, one of the smartest thinkers, I think, out there on the inference market, on everything happening in the hardware world, on just, like, where this whole ecosystem's going. I feel like things have been especially volatile these these past weeks and months. And so as I was thinking about where to start, I figured... I I think our listeners would just love to get your kind of, like, state of the union today with the midterm elections and a lot of fears around what that means. And then, you know, these rumors that like, wait.
-
-Speaker 2 | 01:47 - 01:50
-Is... Our compute prices starting to go down? So what is happening in compute today?
-
-Speaker 1 | 01:50 - 01:57
-Wonderful way to start. Well, delight to be here. Thank you for having me. Yeah. Let's start with the the midterms and what they mean for data centers.
-
-Speaker 1 | 01:57 - 02:19
-So data centers are changing for sure. It is very unpopular to build a large hulking facility in the middle of a population center. It's gonna be very difficult to get new approvals on that. So a lot of the designs we've had or people have basically gotten approval for in 2027 are gonna proceed as planned. But any net new supply looking a little bit dicey, especially for the larger sizes.
-
-Speaker 1 | 02:19 - 02:50
-And I think the industry has reacted by trying to become less obtrusive with the data centers. And so one way we've seen this happen is there's a lot of discussion of modular data centers now. This is something that, you know, we've been excited about for quite some time for other reasons, actually. But modular data centers offer this promise that maybe you can just push the data center out to the fringes of of land and and society that people don't actually wanna live near anyway. And so that's one way that we're seeing industry adapt is like, let's just push the data centers out and and deal with the power challenges and networking challenges.
-
-Speaker 1 | 02:50 - 03:14
-It's easier than getting political approval at this point. Beyond that, I I do think that there is a concern around... Well, all overnight, it seems like 20% of the demand for NVIDIA chips has has gone away. As in we won't be able to sell to a certain class of customers anymore. And so when you take 20% of demand out of a market, well, you get to learn how how strong the supply curve is or how strong the demand curve is underneath that.
-
-Speaker 1 | 03:14 - 03:33
-And I think that's still shaking out. We we don't have clear signals. There are whispers and rumors of like, oh, 10,000 GB300s became available in Malaysia overnight with no buyer. Come in and, you know, try try to do some emergency bidding. I can tell you from our perspective, we haven't seen the asking rate of new data centers that are, you know, contracting for the next three years.
-
-Speaker 1 | 03:33 - 03:44
-We haven't seen that go down. Because in in that sense, those guys are... They already have their cost bases. They already paid for the chips, like, three months ago or or more. Their profitability doesn't change quite a quite a bit yet.
-
-Speaker 1 | 03:44 - 03:58
-I think we will see more distressed supply that's being offloaded from someone who had the chips that wasn't supposed to have the chips, maybe has to find a new buyer. We could see that happening, but generally speaking, we're not seeing a huge downturn in prices yet. Are seeing prices continue to increase.
-
-Speaker 2 | 03:58 - 04:17
-With all this stuff happening or politically in The US, like, we've obviously seen this rise of, like, international neoclouds. Everyone's like, well, stuff's in the stuff in The US is hard, so we should go build this in, you know, in South America where there's power or, you know, Africa, India, all sorts of places. Like, what's your view on on, like, the the international landscape and and the relative appeal of that today?
-
-Speaker 1 | 04:17 - 04:48
-Well, I'm very excited. I I do think there's gonna be a lot of countries that are really, really quick at at kind of finding identifying sites that have abundant power and and abundant, like, I I guess, like, labor to to operate these data centers and and generally more positive views on on what compute can do for a local economy. There will be more countries that are excited to participate here. That said, I think everyone's waiting for more clarity on what's gonna happen with generally export control on GPU. Certainly, there are some friendly geos that are gonna be, I think, well positioned.
-
-Speaker 1 | 04:48 - 05:05
-I think a lot of LatAm is actually really well positioned here or Canada. But then when we talk about APAC, it starts to get really specific country by country. And then Europe is the same way. I think there's gonna be a lot of push for sovereign AI in Europe. We're seeing a lot of excitement there, but that really means that we want European data centers to serve European companies.
-
-Speaker 1 | 05:05 - 05:20
-I'm not so sure about American companies buying from European data centers. It just may not be price competitive. That's roughly what we're seeing right now, but it's too soon to say. I can tell you my personal perspective is that if a deal looks too good to be true, you should be a little careful. We
-
-Speaker 2 | 05:20 - 05:21
-we have we
-
-Speaker 1 | 05:21 - 05:32
-have been offered many interesting deals in APAC, especially in Malaysia that, you know, in retrospect, do seem like they were the mega speed data centers. And I think I'm glad that we didn't take them.
-
-Speaker 2 | 05:32 - 05:42
-I think one thing that, like, our listeners would find fascinating is just like, I feel like you're like this dealmaker. Right? You're like, it feel... And it feels like the compute market is a little bit like the wild west today. Like, maybe at some point, it will standardize a bit more, but I...
-
-Speaker 2 | 05:42 - 05:56
-I'm always surprised at how much this gets done on, like, late night WhatsApps or whatnot. Like, what does it actually look like sitting in your seat, like, figuring out where to get capacity and compute? And, like, how how do these conversations unfold, and how how structured, like, kind of is this market today?
-
-Speaker 1 | 05:56 - 06:08
-It ...</description>
-      <pubDate>Thu, 17 Dec 2026 13:55:47 +0000</pubDate>
-      <guid>https://www.youtube.com/@RedpointAI</guid>
+Speaker 1 | 06:49 - 07:33
+And I'm assuming that the AI is overcoming its inefficiency in cases like the Riemann hypothesis because of compute, which is a really interesting thing, you know, because, like, if you think about that there's, like, kind of two elements in creativity, it's the efficiency of your insight, but also the amount of ideas that you can actually try and verify over time. You know, those two things, one of those can actually, make up for the other one. And so, you know, if something through just random string generation, like the worst brute force idea of all, like just by accident generated an interesting idea. We could debate forever about ...</description>
+      <pubDate>Thu, 17 Dec 2026 12:30:01 +0000</pubDate>
+      <guid>https://www.youtube.com/@DataDrivenNYC/videos</guid>
     </item>
   </channel>
 </rss>
