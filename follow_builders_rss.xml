@@ -5,417 +5,416 @@
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>聚合 AI 领域建设者的 X、播客和博客内容。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:11:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:37:39 +0000</lastBuildDate>
     <item>
-      <title>imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon</title>
-      <link>https://x.com/swyx/status/2138150729554829402</link>
-      <description>作者：Swyx
-账号：@swyx
-简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
-
-affiliations:
-- @AIE
-- @smol_ai
-- @cognition
-- @temporalio
-- @latentspace
-
-imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon</description>
-      <pubDate>Wed, 30 Dec 2026 05:50:33 +0000</pubDate>
-      <guid isPermaLink="false">2138150729554829402</guid>
-    </item>
-    <item>
-      <title>Insane rabbit hole https://t.co/SBg6dI3FyG</title>
-      <link>https://x.com/zarazhangrui/status/2138144928194842827</link>
-      <description>作者：Zara Zhang
-账号：@zarazhangrui
-简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
-
-Insane rabbit hole https://t.co/SBg6dI3FyG</description>
-      <pubDate>Wed, 30 Dec 2026 05:27:30 +0000</pubDate>
-      <guid isPermaLink="false">2138144928194842827</guid>
-    </item>
-    <item>
-      <title>20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.  The pitch was that instead of that &quot;easy mode&quot; installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.  In return you got architecture-optimized programs and you got to feel hardcore 😂...</title>
-      <link>https://x.com/rauchg/status/2138091180613398757</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
-
-20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.
-
-The pitch was that instead of that &quot;easy mode&quot; installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.
-
-In return you got architecture-optimized programs and you got to feel hardcore 😂
-
-I think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.
-
-Fast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.
-
-I suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.</description>
-      <pubDate>Wed, 30 Dec 2026 01:53:55 +0000</pubDate>
-      <guid isPermaLink="false">2138091180613398757</guid>
-    </item>
-    <item>
-      <title>OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw</title>
-      <link>https://x.com/thsottiaux/status/2138086935554113935</link>
-      <description>作者：Thibault Sottiaux
-账号：@thsottiaux
-简介：Codex &amp; ChatGPT @OpenAI
-
-OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw</description>
-      <pubDate>Wed, 30 Dec 2026 01:37:03 +0000</pubDate>
-      <guid isPermaLink="false">2138086935554113935</guid>
-    </item>
-    <item>
-      <title>on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack does well https://t.co/Pases8EYEc</title>
-      <link>https://x.com/swyx/status/2138074809145917542</link>
-      <description>作者：Swyx
-账号：@swyx
-简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
-
-affiliations:
-- @AIE
-- @smol_ai
-- @cognition
-- @temporalio
-- @latentspace
-
-on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack does well https://t.co/Pases8EYEc</description>
-      <pubDate>Wed, 30 Dec 2026 00:48:52 +0000</pubDate>
-      <guid isPermaLink="false">2138074809145917542</guid>
-    </item>
-    <item>
-      <title>AI alignment with theft and genocide. https://t.co/x9Bro7MMi2</title>
-      <link>https://x.com/amasad/status/2138072611011621004</link>
-      <description>作者：Amjad Masad
-账号：@amasad
-简介：ceo @replit. civilizationist
-
-AI alignment with theft and genocide. https://t.co/x9Bro7MMi2</description>
-      <pubDate>Wed, 30 Dec 2026 00:40:08 +0000</pubDate>
-      <guid isPermaLink="false">2138072611011621004</guid>
-    </item>
-    <item>
-      <title>When is a good time?</title>
-      <link>https://x.com/thsottiaux/status/2138064766333804799</link>
-      <description>作者：Thibault Sottiaux
-账号：@thsottiaux
-简介：Codex &amp; ChatGPT @OpenAI
-
-When is a good time?</description>
-      <pubDate>Wed, 30 Dec 2026 00:08:58 +0000</pubDate>
-      <guid isPermaLink="false">2138064766333804799</guid>
-    </item>
-    <item>
-      <title>If you can’t think of anything else to do right now, just have skydive get rid of all those old addresses and expired credit cards that Apple keeps trying to auto fill for you https://t.co/FJEtVN5KgG</title>
-      <link>https://x.com/thenanyu/status/2138059920809632148</link>
-      <description>作者：Nan Yu
-账号：@thenanyu
-简介：codex @openai. prev @linear
-
-If you can’t think of anything else to do right now, just have skydive get rid of all those old addresses and expired credit cards that Apple keeps trying to auto fill for you https://t.co/FJEtVN5KgG</description>
-      <pubDate>Tue, 29 Dec 2026 23:49:43 +0000</pubDate>
-      <guid isPermaLink="false">2138059920809632148</guid>
-    </item>
-    <item>
-      <title>3D slop era.</title>
-      <link>https://x.com/amasad/status/2138050687787221395</link>
-      <description>作者：Amjad Masad
-账号：@amasad
-简介：ceo @replit. civilizationist
-
-3D slop era.</description>
-      <pubDate>Tue, 29 Dec 2026 23:13:01 +0000</pubDate>
-      <guid isPermaLink="false">2138050687787221395</guid>
-    </item>
-    <item>
-      <title>assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence  input-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*  slow agi is artificial intelligence but is not artificial lif...</title>
-      <link>https://x.com/swyx/status/2138042198377803999</link>
-      <description>作者：Swyx
-账号：@swyx
-简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
-
-affiliations:
-- @AIE
-- @smol_ai
-- @cognition
-- @temporalio
-- @latentspace
-
-assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence
-
-input-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*
-
-slow agi is artificial intelligence but is not artificial life
-
-CoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction.
-
-*solved by bot/dot/duet patterns but nobody has committed to it being primary</description>
-      <pubDate>Tue, 29 Dec 2026 22:39:17 +0000</pubDate>
-      <guid isPermaLink="false">2138042198377803999</guid>
-    </item>
-    <item>
-      <title>AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.  The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist.   If you c...</title>
-      <link>https://x.com/garrytan/status/2138039505995419876</link>
-      <description>作者：Garry Tan
-账号：@garrytan
-简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-
-AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.
-
-The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. 
-
-If you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.</description>
-      <pubDate>Tue, 29 Dec 2026 22:28:35 +0000</pubDate>
-      <guid isPermaLink="false">2138039505995419876</guid>
-    </item>
-    <item>
-      <title>My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.  The quote is &quot;We're such retards.&quot; We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context.   I disagree that AI makes founders obsolete. I think it makes way more of the...</title>
-      <link>https://x.com/garrytan/status/2138036358736392320</link>
-      <description>作者：Garry Tan
-账号：@garrytan
-简介：President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-
-My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.
-
-The quote is &quot;We're such retards.&quot; We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. 
-
-I disagree that AI makes founders obsolete. I think it makes way more of them.</description>
-      <pubDate>Tue, 29 Dec 2026 22:16:05 +0000</pubDate>
-      <guid isPermaLink="false">2138036358736392320</guid>
-    </item>
-    <item>
-      <title>Folks in Japan are very nice to my 2 girls except when they accidentally step on wooden floors without taking off their shoes then some of older folks really get freaked out.  Lesson learned.</title>
-      <link>https://x.com/petergyang/status/2138035394331758634</link>
+      <title>If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.  Join 110,000+ subscribers here: https://t.co/yz9xcsfrhF</title>
+      <link>https://x.com/petergyang/status/2138490568531669016</link>
       <description>作者：Peter Yang
 账号：@petergyang
 简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
 
-Folks in Japan are very nice to my 2 girls except when they accidentally step on wooden floors without taking off their shoes then some of older folks really get freaked out.
+If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.
 
-Lesson learned.</description>
-      <pubDate>Tue, 29 Dec 2026 22:12:15 +0000</pubDate>
-      <guid isPermaLink="false">2138035394331758634</guid>
+Join 110,000+ subscribers here:
+https://t.co/yz9xcsfrhF</description>
+      <pubDate>Thu, 31 Dec 2026 04:20:57 +0000</pubDate>
+      <guid isPermaLink="false">2138490568531669016</guid>
     </item>
     <item>
-      <title>The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram</title>
-      <link>https://www.youtube.com/@LatentSpacePod</link>
-      <description>播客：Latent Space
-
-Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do.
-
-And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.
-
-Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks.
-
-Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped.
-
-And that's basically the, uh, API version of OpenAI Skydive, which is a really mind-blowing way of interacting with your computer live with your voice and just doing computer use all at the same time.
-
-And I've basically been struggling in my entire Late in Space and AIE work to try to accurately cover multimodality. People usually have a multimodality track in their conferences, and mostly I've stopped.
-
-I, I had one in 2024. Really, people have just, like, really different things when they mean multimodality.
-
-They, they mean voice, they mean image gen, they mean, uh, world models sometimes, um, and they mean all sorts of different things. And actually, those problems are quite different usually.
-
-I feel like the return of multimodality is here [laughs] because Astra now has native video and audio encoders.
-
-Uh, for a long time Gemini was the only frontier model that had native video understanding, still underrated for doing things like editing this video podcast.
-
-And I just think, like, this, this sort of real-time multimodal interaction AI race is on now, uh, in a, in a way that was very, very not on at, let's say, at the start of this year.
-
-And I think that's a really good thing. Um, the world has been trending towards very long-running, more reasoning, multi-day, ten-thousand-agent type, uninterpretable, very inhuman behavior-type models for a long time.
-
-And to see this swing back towards system one, towards live interaction real time is very promising. There are trade-offs.
-
-Um, I didn't know until I read the fine print, and maybe some of you don't know, that OpenAI Skydive is actually a GPT 6.1 tera model.
-
-Uh, so you are running a dumber model, but usually if you're watching the screen and just telling your computer what to do, probably you don't need a super smart model. Would it be nice? Yeah, it would be.
-
-We've done episodes on computer use. Uh, definitely check out our Dev Day episode with Ari Weinstein, uh, who eventually ended up leading OpenAI Skydive. So, uh, we'll link it in the description here.
-
-Uh, but today's guest is Quinla Cramer, who we've known for a long time, and he's been a big supporter of AIE, uh, and now Late in Space with, uh, Daily.
-
-There's a super interesting story here, and super timely story here because they just got acquired by Deepgram. Deepgram, who sponsored the podcast before, but this is, uh, a separate episode.
-
-And, um, we find a lot of interesting s- uh, overlaps in the conversation here. Um, Daily and Deepgram started in the same YC batch.
-
-Uh, they're both committed to voice AI, but they worked on different pieces of the infrastructure.
-
-And I think something that Daily is super known for now is the Pipecat framework, which is an open source, vendor-neutral orchestration framework for anything from cascaded workflows to end-to-end workflows, which I think is very underrated in terms of the approach or future-proofing the code that you use to bui- build your voice agents.
-
-Uh, and I think the whole point, and, and I keep saying voice agents, is actually not what Quinla's actual message is. Yes, his main business is voice, but that's where AI used to be, that it was primarily voice.
-
-But really, uh, he's talking about real-time interaction, like, ways of working with computers. Uh, and that's why he, in his AI engineer talk this year, he talked about the new primitives of building AI-native software.
-
-He talked about his demo, Gradient Bank, but he's also, uh, shipping a lot. He's one of the most prolific demo builders I've seen, um, as a founder, as a CEO, as a parent.
-
-Um, I don't know how he does it, but he just loves, genuinely loves technology, and I think you can see that in his conversation. And I think we're gonna attach a few of his demos here.
-
-There's just too many to go through. We can talk about his micro-thinking demo, his sarcasm detector, his real-time context standard, his predictions on 2027, his semantic word error rate type discussions.
-
-There's a lot, a lot. You think voice is solved.
-
-Voice is absolutely not solved, uh, when it comes to understanding humans and interacting with AI in a way that doesn't make us tired, make us frustrated for customer support, for, uh, emotional support, for any other types of voice, uh, interactions and real-time interactions.
-
-We speak three times faster than we type, and we are able to natively, in higher bandwidth, convey a lot more emotion and disfluencies and all the other qualities of speech that are not conveyed in text.
-
-And I think the higher bandwidth versions of AI that are coming because all these models are improving and the infrastructure and GPUs by which we serve these models are also improving, uh, means that true AGI will not be text only, will not be code only.
-
-Uh, it will be truly multimodal. And so the return of multimodal, I guess, is the theme of the pod here. But really, I think this is just a very exciting conversation about the future of computing in general.
-
-Um, and I think it is led by voice, but it is clearly now broadening out to the rest of multimodality and real-time interaction with computers. And in my mind, there's no better guest than Quinla.
-
-This holiday season, we're super excited to work again with GiveDirectly, a nonprofit that lets you send cash straight to families in extreme poverty.
-
-GiveDirectly pays people with mobile money sent digitally to their cell phone, which skips all middlemen.
-
-Of every dollar you give, eighty-seven cents reaches the end recipient, with the rest covering the cost of getting it there.
-
-And there are more than two hundred academic studies on this direct cash approach They consistently find that families earn more, eat better, and more of their kids stay in school even years later.
-
-And in Kenya, one study found every dollar GiveDirectly delivered created two dollars fifty cents in new local economy activity and did not cause significant inflation.
-
-You can read all their research and financials at givedirectly.org/latent, and we're so excited to work with them. I hope in this time of reflection, you're also thinking about those less fortunate than us.
-
-So check out givedirectly.org/latent while you're listening, and let's get into the future of human computing. I pitched probably fifteen VCs I knew. Probably twelve of them said, &quot;Video calls? I don't see it.
-
-Like, I'm never gonna do a video call. I just talk on the phone.&quot; Like, literally everybody in the world is gonna talk to an LLM multiple times a day. There's just no question about that.
-
-What the VCs in the Valley say is that voice for enterprise is the second fastest-growing use case behind coding agents for LLMs.
-
-Like, GPT-4.1 is still the most widely used model in production voice because it was the last non-reasoning SOTA model where they publicly launched Claude Code.
-
-And I was using Claude Code, and I hit the moment where it said, &quot;Compacting,&quot; and I couldn't type anymore. And I was like, &quot;Wait, what?&quot;
-
-Like, we've been doing asynchronous non-block-blocking compaction in voice agents for a year and a half. And Scott's pitch was like, &quot;Let's build the biggest voice company in the world.&quot;
-
-[upbeat music] Okay, we're here in the studio with Quinla Cramer, CEO of Daily and Pipecat, and now Deepgram. Welcome. Yeah. Well, we just got acquired, so I'm getting used to the, uh, the intro.
-
-I'm head of open source at Deepgram- Yeah... as of yesterday, officially. Congrats. Tha...</description>
-      <pubDate>Tue, 29 Dec 2026 21:57:06 +0000</pubDate>
-      <guid>https://www.youtube.com/@LatentSpacePod</guid>
-    </item>
-    <item>
-      <title>Link: https://t.co/JsPZueH52R</title>
-      <link>https://x.com/zarazhangrui/status/2138022680481968609</link>
-      <description>作者：Zara Zhang
-账号：@zarazhangrui
-简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
-
-Link: https://t.co/JsPZueH52R</description>
-      <pubDate>Tue, 29 Dec 2026 21:21:44 +0000</pubDate>
-      <guid isPermaLink="false">2138022680481968609</guid>
-    </item>
-    <item>
-      <title>A Chinese style 2027 calendar that helps you make &amp;amp; save money.  Printable too https://t.co/uL4POFbHGP</title>
-      <link>https://x.com/zarazhangrui/status/2138022547883241856</link>
-      <description>作者：Zara Zhang
-账号：@zarazhangrui
-简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
-
-A Chinese style 2027 calendar that helps you make &amp;amp; save money.
-
-Printable too https://t.co/uL4POFbHGP</description>
-      <pubDate>Tue, 29 Dec 2026 21:21:12 +0000</pubDate>
-      <guid isPermaLink="false">2138022547883241856</guid>
-    </item>
-    <item>
-      <title>I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.  I think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.  There’s p...</title>
-      <link>https://x.com/rauchg/status/2138007487752372594</link>
-      <description>作者：Guillermo Rauch
-账号：@rauchg
-简介：@vercel CEO
-
-I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.
-
-I think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.
-
-There’s probably a carve out for games, where the artistic component shines through. But I’ve noticed non-experts struggle with the last mile of what makes something truly great, like performance and product usability.
-
-Maybe the tldr is that AI has a “rich get richer” effect for experts, they produce more and higher quality stuff. It’s worth becoming great!</description>
-      <pubDate>Tue, 29 Dec 2026 20:21:21 +0000</pubDate>
-      <guid isPermaLink="false">2138007487752372594</guid>
-    </item>
-    <item>
-      <title>Now we can get Luka https://t.co/sozLo32gp2</title>
-      <link>https://x.com/thenanyu/status/2137988096197378496</link>
-      <description>作者：Nan Yu
-账号：@thenanyu
-简介：codex @openai. prev @linear
-
-Now we can get Luka https://t.co/sozLo32gp2</description>
-      <pubDate>Tue, 29 Dec 2026 19:04:18 +0000</pubDate>
-      <guid isPermaLink="false">2137988096197378496</guid>
-    </item>
-    <item>
-      <title>Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?</title>
-      <link>https://x.com/thsottiaux/status/2137980066672112019</link>
+      <title>I want to say that we’re sorry.  The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessiv...</title>
+      <link>https://x.com/thsottiaux/status/2138488687654748540</link>
       <description>作者：Thibault Sottiaux
 账号：@thsottiaux
 简介：Codex &amp; ChatGPT @OpenAI
 
-Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?</description>
-      <pubDate>Tue, 29 Dec 2026 18:32:24 +0000</pubDate>
-      <guid isPermaLink="false">2137980066672112019</guid>
-    </item>
-    <item>
-      <title>https://t.co/ddG8A3KRIK</title>
-      <link>https://x.com/adityaag/status/2137973938475147596</link>
-      <description>作者：Aditya Agarwal
-账号：@adityaag
-简介：General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
+I want to say that we’re sorry.
 
-https://t.co/ddG8A3KRIK</description>
-      <pubDate>Tue, 29 Dec 2026 18:08:03 +0000</pubDate>
-      <guid isPermaLink="false">2137973938475147596</guid>
-    </item>
-    <item>
-      <title>few https://t.co/4Z5odOaIYC</title>
-      <link>https://x.com/danshipper/status/2137925211043364898</link>
-      <description>作者：Dan Shipper
-账号：@danshipper
-简介：ceo @every | the only subscription you need to stay at the edge of AI
+The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.
 
-few https://t.co/4Z5odOaIYC</description>
-      <pubDate>Tue, 29 Dec 2026 14:54:25 +0000</pubDate>
-      <guid isPermaLink="false">2137925211043364898</guid>
+We gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.
+
+You shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.
+
+Many of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.
+
+Having reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.
+
+I know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.</description>
+      <pubDate>Thu, 31 Dec 2026 04:13:28 +0000</pubDate>
+      <guid isPermaLink="false">2138488687654748540</guid>
     </item>
     <item>
-      <title>France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise reacting to and interacting with it is wild, for a country that represents &amp;lt;1% of the world population.</title>
-      <link>https://x.com/mattturck/status/2137916819474419864</link>
+      <title>Updated https://t.co/HGcPB1iDyM with the latest guidance. P-256/Ed25519 now officially deprecated.</title>
+      <link>https://x.com/rauchg/status/2138481898263556439</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+Updated https://t.co/HGcPB1iDyM with the latest guidance. P-256/Ed25519 now officially deprecated.</description>
+      <pubDate>Thu, 31 Dec 2026 03:46:30 +0000</pubDate>
+      <guid isPermaLink="false">2138481898263556439</guid>
+    </item>
+    <item>
+      <title>I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).  It's also great to have an HBO show that I can watch with my kids.</title>
+      <link>https://x.com/petergyang/status/2138460521330598397</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).
+
+It's also great to have an HBO show that I can watch with my kids.</description>
+      <pubDate>Thu, 31 Dec 2026 02:21:33 +0000</pubDate>
+      <guid isPermaLink="false">2138460521330598397</guid>
+    </item>
+    <item>
+      <title>guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a &quot;100%&quot; confidence its written by ai*?  i can't believe you guys want to believe so hard that you buy that bullshit and bully this po...</title>
+      <link>https://x.com/swyx/status/2138456364330443216</link>
+      <description>作者：Swyx
+账号：@swyx
+简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
+
+affiliations:
+- @AIE
+- @smol_ai
+- @cognition
+- @temporalio
+- @latentspace
+
+guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a &quot;100%&quot; confidence its written by ai*?
+
+i can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?
+
+yes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.
+
+*and that's IF you know the model in advance
+
+**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man</description>
+      <pubDate>Thu, 31 Dec 2026 02:05:02 +0000</pubDate>
+      <guid isPermaLink="false">2138456364330443216</guid>
+    </item>
+    <item>
+      <title>We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours https://t.co/JGlHMfD2kq</title>
+      <link>https://x.com/zarazhangrui/status/2138455042109985173</link>
+      <description>作者：Zara Zhang
+账号：@zarazhangrui
+简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+
+We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours https://t.co/JGlHMfD2kq</description>
+      <pubDate>Thu, 31 Dec 2026 01:59:47 +0000</pubDate>
+      <guid isPermaLink="false">2138455042109985173</guid>
+    </item>
+    <item>
+      <title>Vercel’s got your back 🔒 https://t.co/iJljdYiky5</title>
+      <link>https://x.com/rauchg/status/2138454083388518872</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+Vercel’s got your back 🔒 https://t.co/iJljdYiky5</description>
+      <pubDate>Thu, 31 Dec 2026 01:55:58 +0000</pubDate>
+      <guid isPermaLink="false">2138454083388518872</guid>
+    </item>
+    <item>
+      <title>Each grain of sand is a merged PR. 2026 saw a massive acceleration. 2027 will be even faster. https://t.co/iB97ZKO3Ls</title>
+      <link>https://x.com/rauchg/status/2138451554386813098</link>
+      <description>作者：Guillermo Rauch
+账号：@rauchg
+简介：@vercel CEO
+
+Each grain of sand is a merged PR.
+2026 saw a massive acceleration.
+2027 will be even faster. https://t.co/iB97ZKO3Ls</description>
+      <pubDate>Thu, 31 Dec 2026 01:45:55 +0000</pubDate>
+      <guid isPermaLink="false">2138451554386813098</guid>
+    </item>
+    <item>
+      <title>For most normal people, I don't think intelligence is actually as important a model attribute as folks think.   I think most people prefer an AI with good enough intelligence and an amazing personality.</title>
+      <link>https://x.com/petergyang/status/2138443332359700723</link>
+      <description>作者：Peter Yang
+账号：@petergyang
+简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+
+For most normal people, I don't think intelligence is actually as important a model attribute as folks think. 
+
+I think most people prefer an AI with good enough intelligence and an amazing personality.</description>
+      <pubDate>Thu, 31 Dec 2026 01:13:15 +0000</pubDate>
+      <guid isPermaLink="false">2138443332359700723</guid>
+    </item>
+    <item>
+      <title>track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:  • Evals • Graphs • Security • Frontier AI • Sovereign AI • Context (MCP) • Outcome Engines • Verifiable Systems • System One models • Product Engineering • Technical Leadership  CFP closes TOMORROW. las...</title>
+      <link>https://x.com/swyx/status/2138431656059109403</link>
+      <description>作者：Swyx
+账号：@swyx
+简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
+
+affiliations:
+- @AIE
+- @smol_ai
+- @cognition
+- @temporalio
+- @latentspace
+
+track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:
+
+• Evals
+• Graphs
+• Security
+• Frontier AI
+• Sovereign AI
+• Context (MCP)
+• Outcome Engines
+• Verifiable Systems
+• System One models
+• Product Engineering
+• Technical Leadership
+
+CFP closes TOMORROW.
+last min discounts for subscribers within
+
+see you in London!</description>
+      <pubDate>Thu, 31 Dec 2026 00:26:51 +0000</pubDate>
+      <guid isPermaLink="false">2138431656059109403</guid>
+    </item>
+    <item>
+      <title>A leading indicator of AI's impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI.  I wonder if doctors are already noticing an increase in the depth, breadth and rigor of these conversations - esp around hard to pin down he...</title>
+      <link>https://x.com/realmadhuguru/status/2138414517575107061</link>
+      <description>作者：Madhu Guru
+账号：@realmadhuguru
+简介：Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.
+
+A leading indicator of AI's impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI.
+
+I wonder if doctors are already noticing an increase in the depth, breadth and rigor of these conversations - esp around hard to pin down health conditions.
+
+On appointments with two different doctors recently, I brought my AI research and they found some unexpected hypotheses plausible and appreciated the creativity of the suggested tests. Both asked me to share my detailed notes and followed up on them.
+
+Given how early we are in AI adoption, much of its impact is probably still playing out in the earlier stages of the healthcare journey - patient research, doctor conversations and diagnostic exploration. 
+
+The scaled impact on health outcomes will take longer to measure.
+
+Curious if anyone has seen data on this or if physicians are observing this broadly in their practice.</description>
+      <pubDate>Wed, 30 Dec 2026 23:18:45 +0000</pubDate>
+      <guid isPermaLink="false">2138414517575107061</guid>
+    </item>
+    <item>
+      <title>How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure</title>
+      <link>https://www.youtube.com/@LatentSpacePod</link>
+      <description>播客：Latent Space
+
+They can tell you like, &quot;Hey, you know, in my contract, I'm gonna pay you twenty dollars for this service.&quot; And under the hood, they can just be paying you fifteen dollars, and you just have to find out on your own.
+
+You have to litigate against them. You have to basically fight tooth and nail. Let's say there's a hundred dollars to be spent on the life cycle of care for your issue. Maybe you have a, a knee problem.
+
+A hospital is always trying to think about, &quot;How do we get ninety-nine percent of that hundred dollars to be spent within our network versus outside?&quot; Healthcare debt is one of the biggest problems people face.
+
+About fifty percent of personal bankruptcies happen due to healthcare costs. For us, our agents handle most of the billing work now.
+
+For instance, seventy percent of appeals are written by an agent, uh, and sent by the agent. Something like ninety percent of determining decisions by going into portal are done by an agent.
+
+You can run in a direction, which might be the totally wrong direction, way faster and way more aggressively. So the cost of bad decisions has also gone way, way up.
+
+[on-hold music] All right, we have Dhruv Parthasarathy. Uh, you're the CTO of Commure. That's right. Is it Commure? Commure. Yeah. Okay, Commure. That's what we say on the inside. Um, yeah. Thank you for coming.
+
+Could you just give, like, a brief, like, intro, like how did you get involved in Commure? Um, why did you guys start the company? Yeah. So I hel-- you know, I'm one of the co-founders at Commure.
+
+Um, in terms of why we started the company, we started about now almost nine to ten years ago.
+
+Uh, our goal was, you know, think about it, it as like kind of the Obama-era hopefulness of like can technology be a positive force in society?
+
+And, um, the goal was like, okay, you know, there's enough apps, there's enough, like, SaaS applications. Can we actually do something in industries that matter a lot to people's daily lives?
+
+And health was one of those things where we were like, clearly, if we do something here, there can be a really positive implication on people in a non-controversial way and a net positive way.
+
+So our interest was always like, how do we take all this awesome technology that's happening and bring it into people's lives, specifically around their health?
+
+If you look at what are the things that have gotten crazy expensive in American society over the last twenty years, healthcare is one of them. The others are education and housing, right?
+
+So that was our motivation getting involved in all of this is can technology actually have a positive impact on healthcare, bring down costs, make it more affordable, abundant, et cetera?
+
+And yeah, so that, that's how we got started. Cool. So you guys started with, like, blood testing devices. So like- Yeah... maybe we can, like, look at this timeline a little bit. Yeah.
+
+You mentioned it's, like, a little bit off, but, you know- Yeah, yeah... we can, we can work with it. Sure. Um, so yeah, you guys started with, like, blood testing devices.
+
+So maybe like, yeah, like why, like what was the hypothesis there? And then maybe like- Yeah... um, we can talk about the evolution of that. Yeah. Why don't I just walk you through- Yeah, sure... the full evolution?
+
+Yeah. So we started kind of right after the time CNNs were having their big moment, which is CommNet.
+
+Um, and we saw a clear opportunity to start applying all this imaging research towards basically the idea of classifying blood cells and counting them.
+
+And so we built a device that would essentially take a drop of your blood, turn it into a blood smear, which is what pathologists do, and then do the same things a human pathologist does under a microscope, which is count the number of blood cells, classify them, and by doing so, give you your blood count, specifically your what's called a CBC panel, which is your white blood count, neutrophil count, lymphocyte count, eosinophils, a few other markers.
+
+And so yeah, the-- we, we built- Normally, pe-people would have done that, like, by eye, physically counting. Um, there's, there's two ways. Okay.
+
+There's something called a flow cytometer, which is you take a vial of blood, uh, and you send it through this machine that essentially looks at light deflection to determine the size and amount of particles.
+
+And then there's also the human manual way, which is pathology, which is you create a blood smear from the sample, you count the cells, you take images on a microscope.
+
+So our device was essentially a microscope with a camera attached to it that did all this offline processing on, on the cells. Um, and we got that product fully FDA cleared, so pretty remarkable.
+
+Like, we figured out everything from how to run clinical trials, how to get a device through the FDA, and we did so.
+
+Even today, there are, there are thousands of oncology patients throughout the country who use our product to know their blood count at home, which is not, not really something that existed before we got started.
+
+So we started there, right? And exciting, we were all-- we were basically, like, much more interested in the technology side than the business side back then. And, and that was kind of-- 'cause we were all engineers.
+
+Yeah. And then we, we got into the industry, and we started learning, like, uh, we started going to small healthcare practices and be like, &quot;Hey, you can use this to monitor your patients, et cetera.&quot;
+
+The next thing we learned was, okay, doctors needed to basically bill for the services associated with this, with this device to be able to make money and for this all to make sense to them. And so we're like, &quot;Great.
+
+Okay, we'll help you bill for it.&quot; And there was a program called Remote Patient Monitoring where you can start billing for monitoring things for patients, right?
+
+And so then we got into, okay, can we start not only giving the devices, but billing for the services associated with it so that doctors don't need to basically hand this off to someone else and, you know, our revenue is not dependent on this third-party biller, right?
+
+And so we started doing that, and then we realized, oh my God, this is, one, a lot harder than we expected. The simple process of, of transactions in healthcare are way, way more complicated than you can anticipate.
+
+And two, we realized it's a completely unsolved problem in, in the industry. There's actually no simple way of going from, &quot;I've com-completed this service,&quot; to, &quot;I'm gonna get paid reliably on it.&quot;
+
+So we built a billing platform for our own product, and then we realized it's a much bigger idea, or it's a much more generalized problem, and we can build billing for the entire healthcare practice itself.
+
+And so we started doing that. We got into the broader problem of how do we make sure that all the services you do, you're getting paid for. And then from there, it continued to evolve further.
+
+We, we realized that not only do you need a billing platform, you need a documentation platform, you need a, um, EHR itself, you need an intake system.
+
+So there's all this infrastructure that's missing to run a healthcare practice well, and that's kind of the evolution of the company. We, we, we, we learned about all of it, and we decided to build all of it.
+
+Is there, like, a business reason for moving from, I guess, like, more hardware to the software side of things? Is there a business reason? I would say it's just where the more acute problem was.
+
+Um- And specifically in the provider landscape, they're really missing key software tools. They're not necessarily craving more hardware to do testing, et cetera, right now. Yeah.
+
+And also previously, you mentioned that you guys were trying to sell that microscope product to- Mm-hmm... like these like small like clinics. Mm-hmm.
+
+Were clinics using them or were clinics like sending that off to like a third party and like there's like some lab that was doing it? No. So we d- we didn't do l...</description>
+      <pubDate>Wed, 30 Dec 2026 22:38:12 +0000</pubDate>
+      <guid>https://www.youtube.com/@LatentSpacePod</guid>
+    </item>
+    <item>
+      <title>Link: https://t.co/YrV83bWo1K</title>
+      <link>https://x.com/zarazhangrui/status/2138401420961546547</link>
+      <description>作者：Zara Zhang
+账号：@zarazhangrui
+简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+
+Link: https://t.co/YrV83bWo1K</description>
+      <pubDate>Wed, 30 Dec 2026 22:26:42 +0000</pubDate>
+      <guid isPermaLink="false">2138401420961546547</guid>
+    </item>
+    <item>
+      <title>Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN</title>
+      <link>https://x.com/zarazhangrui/status/2138401350375633297</link>
+      <description>作者：Zara Zhang
+账号：@zarazhangrui
+简介：Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+
+Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN</description>
+      <pubDate>Wed, 30 Dec 2026 22:26:26 +0000</pubDate>
+      <guid isPermaLink="false">2138401350375633297</guid>
+    </item>
+    <item>
+      <title>@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/mi7xHpHYij</title>
+      <link>https://x.com/swyx/status/2138376846370885756</link>
+      <description>作者：Swyx
+账号：@swyx
+简介：achieve ambition with intentionality, intensity, integrity &amp; insanity.
+
+affiliations:
+- @AIE
+- @smol_ai
+- @cognition
+- @temporalio
+- @latentspace
+
+@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/mi7xHpHYij</description>
+      <pubDate>Wed, 30 Dec 2026 20:49:03 +0000</pubDate>
+      <guid isPermaLink="false">2138376846370885756</guid>
+    </item>
+    <item>
+      <title>The self-reinforcing loop of top institutions:  * Ivy league schools admit the most pre-validated kids  * Top VCs pick the most legible founders  * Top investment banks select the companies most likely to be acquired  Pre-ordained success reinforces the brand  Rinse &amp;amp; repeat</title>
+      <link>https://x.com/mattturck/status/2138332816811450601</link>
       <description>作者：Matt Turck
 账号：@mattturck
 简介：VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
 
-France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise reacting to and interacting with it is wild, for a country that represents &amp;lt;1% of the world population.</description>
-      <pubDate>Tue, 29 Dec 2026 14:21:04 +0000</pubDate>
-      <guid isPermaLink="false">2137916819474419864</guid>
+The self-reinforcing loop of top institutions:
+
+* Ivy league schools admit the most pre-validated kids
+
+* Top VCs pick the most legible founders
+
+* Top investment banks select the companies most likely to be acquired
+
+Pre-ordained success reinforces the brand
+
+Rinse &amp;amp; repeat</description>
+      <pubDate>Wed, 30 Dec 2026 17:54:06 +0000</pubDate>
+      <guid isPermaLink="false">2138332816811450601</guid>
     </item>
     <item>
-      <title>Impt thing to grok in this era:  Taste is not a “thing”. Once it becomes a thing it is no longer taste.</title>
-      <link>https://x.com/danshipper/status/2137837529751494941</link>
+      <title>See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zbgFGA1UGT</title>
+      <link>https://x.com/nikunj/status/2138301538154291267</link>
+      <description>作者：Nikunj Kothari
+账号：@nikunj
+简介：partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
+
+See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zbgFGA1UGT</description>
+      <pubDate>Wed, 30 Dec 2026 15:49:49 +0000</pubDate>
+      <guid isPermaLink="false">2138301538154291267</guid>
+    </item>
+    <item>
+      <title>One year ago, I made a bunch of predictions for 2026 in AI.   We graded what I got right and what I got wrong:  0:00 Introduction 1:32 Dan's case for 2026 as the year of agent-native software 9:22 AI subscriptions as the new phone data plan 11:24 The Cursor prediction Dan got wrong 15:49 Knowledge w...</title>
+      <link>https://x.com/danshipper/status/2138273921585774879</link>
       <description>作者：Dan Shipper
 账号：@danshipper
 简介：ceo @every | the only subscription you need to stay at the edge of AI
 
-Impt thing to grok in this era:
+One year ago, I made a bunch of predictions for 2026 in AI. 
 
-Taste is not a “thing”. Once it becomes a thing it is no longer taste.</description>
-      <pubDate>Tue, 29 Dec 2026 09:06:00 +0000</pubDate>
-      <guid isPermaLink="false">2137837529751494941</guid>
+We graded what I got right and what I got wrong:
+
+0:00 Introduction
+1:32 Dan's case for 2026 as the year of agent-native software
+9:22 AI subscriptions as the new phone data plan
+11:24 The Cursor prediction Dan got wrong
+15:49 Knowledge workers leave the terminal behind
+22:33 Proof goes viral, crashes, and becomes an Every benchmark
+30:09 The two-slice team: one pirate and one architect
+34:13 One company agent beats a personal agent for everyone
+38:54 AI creates more work, not mass unemployment
+44:06 The occasions where Dan would rather read AI writing</description>
+      <pubDate>Wed, 30 Dec 2026 14:00:04 +0000</pubDate>
+      <guid isPermaLink="false">2138273921585774879</guid>
     </item>
     <item>
-      <title>If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved?</title>
-      <link>https://x.com/amasad/status/2137803751914405904</link>
+      <title>It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.  This is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible...</title>
+      <link>https://x.com/amasad/status/2138187559565971732</link>
       <description>作者：Amjad Masad
 账号：@amasad
 简介：ceo @replit. civilizationist
 
-If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved?</description>
-      <pubDate>Tue, 29 Dec 2026 06:51:47 +0000</pubDate>
-      <guid isPermaLink="false">2137803751914405904</guid>
+It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.
+
+This is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible to everyone. And that AI safety is a solvable technical problem. Especially if you didn’t wake up a loser.
+
+It’s also no surprise that he’s the one who was scapegoated because the political establishment is also misanthropically aligned.</description>
+      <pubDate>Wed, 30 Dec 2026 08:16:54 +0000</pubDate>
+      <guid isPermaLink="false">2138187559565971732</guid>
+    </item>
+    <item>
+      <title>It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way things were.   The majority of the time you spend coding is not on the glamorous parts that are about solving interesting ...</title>
+      <link>https://x.com/levie/status/2138161568659677228</link>
+      <description>作者：Aaron Levie
+账号：@levie
+简介：ceo @box - your business lives in content. unleash it with AI
+
+It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way things were. 
+
+The majority of the time you spend coding is not on the glamorous parts that are about solving interesting problems, but often tedious yet necessary work that the customer eventually gets very little direct value from.
+
+The time now is almost entirely inverted and you get to spend a much larger chunk of energy on then fun parts, plus you get to actually get software to customers far faster so you see the value of your work quicker. The feedback loop that used to be measured in months can now be days.
+
+Again not every job category will have these same benefits. But anecdotally I’ve heard of plenty of similar stories from doctors, architects, lawyers, and other jobs that have tons of rote and long tail work that isn’t why you get into the profession.</description>
+      <pubDate>Wed, 30 Dec 2026 06:33:37 +0000</pubDate>
+      <guid isPermaLink="false">2138161568659677228</guid>
     </item>
   </channel>
 </rss>
